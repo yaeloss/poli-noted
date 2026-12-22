@@ -2,6 +2,6 @@
   "name": "poli-noted",
   "compatibility_date": "2026-01-01",
   "workers_dev": true,
-  "build": { "command": "mkdir -p dist && cp index.html dist/index.html" },
+  "build": { "command": "mkdir -p dist && cp index.html poli-noted.jpg dist/" },
   "assets": { "directory": "./dist" }
 }
