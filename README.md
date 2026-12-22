@@ -8,7 +8,11 @@ Explore Community Notes on posts by members of the 119th U.S. Congress. Open `in
 
 ## Data and updates
 
-The page contains a static December 22, 2026 snapshot in the `congress-data` JSON element. Deploying the page does not refresh the data. The X widget displays posts already selected from the snapshot. No scheduled importer is included.
+[Refresh Poli Noted](https://github.com/yaeloss/poli-noted/actions/workflows/refresh.yml) checks for new X archives daily at 14:37 UTC. The live page reads `data/latest.json` from the public main branch, caches successful updates and falls back to the embedded December 22, 2026 edition. Opening the HTML directly offline uses the bundled edition. Data updates need no Cloudflare credentials or redeployment.
+
+The importer checks all available ZIP parts and rebuilds public counts from current helpful statuses. It preserves the 119th Congress roster and the historical December 12 proposed-only counts. New candidate posts are prioritized newest first, with optional later matches from the Birdwatch archive. Deleted posts, missing authors, renamed handles and budget limits can cause gaps. The roster requires manual review when membership changes.
+
+The only X credential is the repository Actions secret `X_BEARER_TOKEN`. Never put it in source, an issue or a command line. The one-time mapping starts with 395 matched IDs from [congress-legislators](https://github.com/unitedstates/congress-legislators), excludes three inactive handles and requests at most 573 additional profiles. The job reserves the mapping and up to 100 post IDs per UTC day in `scripts/budget.json` before paid calls. Do not remove these reservations or rerun old code to retry failures. Review failed runs manually. Only main-branch scheduled and manual runs in the original repository are enabled. Run offline tests with `python3 -m unittest discover -s scripts`.
 
 See Methodology on the page for coverage limits, [X Community Notes data](https://communitynotes.x.com/guide/en/under-the-hood/download-data) and [Birdwatch author attribution](https://github.com/travisbrown/birdwatch). Rankings count distinct noted posts. Bernie Sanders and Angus King are grouped with the [Democratic caucus](https://www.dailypress.senate.gov/on-the-floor/senate-facts/) as D*. The embedded data and CSV exports keep their independent affiliation.
 

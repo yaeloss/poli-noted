@@ -1,0 +1,31 @@
+name: Refresh Poli Noted
+on:
+  schedule:
+    - cron: '37 14 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: poli-noted-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && github.repository == 'yaeloss/poli-noted'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validate updater
+        run: python3 -m unittest discover -s scripts
+      - name: Read public archives
+        run: python3 scripts/refresh.py
+      - name: Configure bot identity
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Resolve IDs and publish verified data
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: python3 scripts/publish.py
