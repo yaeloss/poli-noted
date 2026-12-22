@@ -1,6 +1,6 @@
 {
-  "mapping": 100,
-  "paused": false,
+  "mapping": 0,
+  "paused": true,
   "queue": [
     "AOC",
     "AdamSchiff",
