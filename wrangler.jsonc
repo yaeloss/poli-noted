@@ -2,6 +2,7 @@
   "name": "poli-noted",
   "compatibility_date": "2026-01-01",
   "workers_dev": true,
+  "routes": [{"pattern":"polinoted.com/*","zone_name":"polinoted.com"},{"pattern":"*.polinoted.com/*","zone_name":"polinoted.com"}],
   "build": { "command": "mkdir -p dist && cp index.html poli-noted.jpg dist/" },
   "assets": { "directory": "./dist" }
 }
