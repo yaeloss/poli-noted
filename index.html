@@ -2147,6 +2147,41 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
 #recent-posts p{-webkit-line-clamp:2;margin:7px 0}
 #latest header button{white-space:nowrap}
 #latest{padding:22px 0}}
+
+.jump{display:flex;gap:16px;flex-wrap:wrap;margin-top:16px;font-size:14px}
+.jump a,.caucus a{color:var(--dem);text-decoration:none;font-weight:600}
+.caucus,#topics p{font-size:14px;color:var(--ink-3);margin:0 0 16px}
+.caucus b{color:var(--dem)}
+.portrait,.place{display:inline-grid;place-items:center;flex:none;border-radius:50%;font-weight:650}
+.portrait{width:50px;height:50px;overflow:hidden;position:relative;background:var(--bg-inset)}
+.portrait img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 24%}
+.place{width:30px;height:30px}
+.place-1{color:#684400;background:#ffe5a0}
+.place-2{color:#344256;background:#dfe6ef}
+.place-3{color:#773a22;background:#f6d4bb}
+.member-cell .party-badge{order:1}
+.num-strong{font-size:20px}
+#topics{border-top:1px solid;padding:28px 0;margin-top:26px}
+#topics h2{font:500 38px var(--serif);letter-spacing:-.04em;margin:0 0 10px}
+#topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px 26px}
+#topic-grid button{display:flex;justify-content:space-between;position:relative;background:none;border:none;color:inherit;font:500 15px var(--sans);cursor:pointer;padding:7px 0 12px;border-bottom:3px solid var(--rule)}
+#topic-grid button:hover,#topic-grid b{color:var(--dem)}
+#topic-grid button:disabled{opacity:.55;cursor:default}
+#topic-grid i{position:absolute;bottom:-3px;background:var(--dem);height:3px}
+@media(max-width:740px){
+.portrait{width:36px;height:36px}.place{width:23px;height:23px}
+.member-cell .party-badge{font-size:10px;width:18px;height:18px}
+.member-name{white-space:normal}.num-strong{font-size:16px}
+#topic-grid{grid-template-columns:1fr 1fr;gap:10px 18px}
+#topic-grid button{font-size:13px}
+.jump{gap:9px;font-size:13px}
+}
+@media(max-width:740px){
+table.leaderboard th[data-sort=rank]{width:29px!important}
+table.leaderboard th[data-sort=np]{font-size:0}
+table.leaderboard th[data-sort=np]:before{content:'Posts';font-size:13px}
+table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
+}
 </style>
 </head>
 <body>
@@ -2155,7 +2190,8 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
 <header class="container hero-grid" id="sec-overview"><div>
 <h1>Poli Noted<span>.</span></h1>
 <p>Tracking Community Notes on X across the U.S. House and Senate.</p>
-<small>Project by <a href="https://x.com/yaeloss" style="color:var(--dem);font-weight:600">@yaeloss</a> · Updated December 22, 2026</small>
+<small>Project by <a href="https://x.com/yaeloss" style="color:var(--dem);font-weight:600">@yaeloss</a> · <a href="https://github.com/yaeloss/poli-noted" style="color:var(--dem);font-weight:600">Contribute on GitHub ↗</a></small>
+<div class="jump"><a href="#sec-record">Leaderboard ↓</a><a href="#topics">Topics ↓</a><small>Data as of Dec 22, 2026</small></div>
 <div class="kpi-strip" aria-label="Live filtered summary statistics">
         <div class="kpi-tile">
           <div class="kpi-label">Members Tracked</div>
@@ -2210,9 +2246,10 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
           <option value="ALL">All states</option>
         </select>
 <button id="btn-reset" class="reset-btn">Clear</button><span hidden id="filter-summary"></span></div>
+<p class="caucus"><b>D*</b> Bernie Sanders and Angus King are independents who <a href="https://www.dailypress.senate.gov/on-the-floor/senate-facts/">caucus with Democrats</a>. We count them with Democrats in the rankings and charts.</p>
 <div class="record-tabs-bar">
       <div class="tab-group" role="tablist">
-        <button class="tab-btn active" data-tab="leaderboard">Members <span class="tab-count" id="tab-count-members">—</span></button>
+        <button class="tab-btn active" data-tab="leaderboard">Leaderboard <span class="tab-count" id="tab-count-members">—</span></button>
         <button class="tab-btn" data-tab="explorer">Noted posts <span class="tab-count" id="tab-count-posts">—</span></button>
       </div>
       <div class="table-toolbar" id="leaderboard-controls">
@@ -2234,7 +2271,7 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
                 <th data-sort="member">Member <span class="sort-arrow"></span></th>
                 <th data-sort="chamber" style="width:88px;">Chamber <span class="sort-arrow"></span></th>
                 <th data-sort="accounts" class="col-handles">Accounts <span class="sort-arrow"></span></th>
-                <th data-sort="np" class="num sorted">Noted posts <span class="sort-arrow">&#9660;</span></th>
+                <th data-sort="np" aria-label="Noted posts" class="num sorted">Noted posts <span class="sort-arrow">&#9660;</span></th>
                 <th data-sort="cn" class="num">Notes <span class="sort-arrow"></span></th>
                 <th data-sort="pp" class="num" title="Distinct posts with proposed/unrated misleading notes only, through Dec 12, 2026">Proposed* <span class="sort-arrow"></span></th>
                 <th data-sort="rate" class="num" title="Publicly noted posts as a share of all noted + proposed-only posts">Conv. % <span class="sort-arrow"></span></th>
@@ -2270,6 +2307,9 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
     </div>
   </section>
 
+<section id="topics"><h2>Topics</h2>
+<p>Noted posts by topic for the selected members. Keywords in the archived Community Note suggest topics, which can overlap. Select a topic to read the matches.</p>
+<div id="topic-grid"></div></section>
 <details class="extra" id="analysis"><summary>Analysis</summary><section class="sec-block" id="sec-signals">
     <div class="sec-header">
       <div>
@@ -2400,6 +2440,8 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
           against verified official, personal, and campaign X accounts of all <strong>533 sitting voting members</strong>
           of the 119th U.S. Congress (100 Senators across 222 accounts; 433 sitting voting Representatives across 749 accounts).
         </p>
+        <h3>Leaderboard and topics</h3>
+        <p>Rank is based on noted posts, with helpful note count breaking ties. D* indicates an independent in the Democratic caucus. CSV files retain official party labels. The topic beside a member is their most frequent named topic. We match keywords in one archived note per post, excluding links. Other means no match. Labels can miss context or reflect the correction instead of the original claim.</p>
         <h3>How posts are counted</h3>
         <ul>
           <li><strong>Publicly Noted Posts:</strong> Distinct X posts with at least one note whose authoritative status in <code>noteStatusHistory</code> is <code>CURRENTLY_RATED_HELPFUL</code> and classification is <code>MISINFORMED_OR_POTENTIALLY_MISLEADING</code>.</li>
@@ -2471,8 +2513,11 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
   'use strict';
 
   const DATA = JSON.parse(document.getElementById('congress-data').textContent);
-  const MEMBERS = DATA.members;
-  const POSTS = DATA.posts;
+  const caucus = new Set(['S000033','K000383']);
+  const group = row => caucus.has(row.b) ? {...row,p:'D'} : row;
+  const MEMBERS = DATA.members.map(group);
+  const POSTS = DATA.posts.map(group);
+  const partyMark = row => caucus.has(row.b) ? 'D*' : row.p;
 
   const STATE_NAMES = {
     AL:'Alabama', AK:'Alaska', AZ:'Arizona', AR:'Arkansas', CA:'California',
@@ -2607,6 +2652,35 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
     return MONTH_SHORT[Number(mo) - 1] + ' ' + y;
   }
 
+  // Multiple labels are allowed. Match note prose only, never URLs or member names.
+  const topicRules = {
+    'Economics': /\b(econom(?:y|ic|ics)|inflation|gdp|tariffs?|tax(?:es|ation)?|prices?|unemployment|wages?|deficit|debt|spending|credit cards?|interest rates?|revolving credit|jobs report|trade deficit|stock market)\b/i,
+    'AI': /\b(AI|artificial intelligence|chatgpt|openai|deepfakes?|grok|generative ai|machine learning)\b/i,
+    'Gender': /\b(gender|transgender|transsexual|trans (?:women|men|people|athletes)|nonbinary|non-binary|gender-affirming|biological (?:sex|male|female)|puberty blockers?)\b/i,
+    'Immigration': /\b(immigra\w+|migrants?|asylum|deport\w*|undocumented|border patrol|illegal aliens?|cbp|ICE agents?)\b/i,
+    'Elections': /\b(election\w*|ballots?|voters?|voting|electoral|redistricting|gerrymander\w*|voter id|polling places?)\b/i,
+    'Health': /\b(healthcare|health care|medicaid|medicare|vaccin\w*|covid|fda|cdc|hospitals?|abortion|health insurance|obamacare|prescription drugs?)\b/i,
+    'Foreign affairs': /\b(ukrain\w*|russia\w*|israel\w*|gaza|hamas|palestin\w*|iran\w*|china|chinese|nato|foreign aid|foreign policy|united nations|ceasefire|lebanon|taiwan|venezuela)\b/i,
+    'Law & justice': /\b(courts?|judges?|lawsuits?|doj|fbi|criminal\w*|crimes?|convicted|indict\w*|prosecut\w*|arrest\w*|police|sentenced|prison|felony|pardon\w*)\b/i,
+    'Energy & climate': /\b(climate|emissions|fossil fuels?|renewables?|solar power|wind power|oil production|natural gas|gasoline|electricity|carbon dioxide|energy policy)\b/i,
+    'Guns': /\b(guns?|firearms?|second amendment|mass shootings?|assault weapons?|rifles?)\b/i
+  };
+  function topicCounts(posts) {
+    const counts = Object.fromEntries([...Object.keys(topicRules),'Other'].map(k=>[k,0]));
+    for(const post of posts) for(const topic of post.topics) counts[topic]++;
+    return Object.entries(counts).sort((a,b)=>b[1]-a[1]);
+  }
+  function renderTopics(posts) {
+    const grid=document.getElementById('topic-grid');
+    grid.innerHTML=topicCounts(posts).map(([label,n])=>
+      `<button data-topic="${label}" ${n?'':'disabled'}><span>${label}</span><b>${n}</b><i style="width:${100*n/(posts.length||1)}%"></i></button>`).join('');
+  }
+  document.getElementById('topic-grid').onclick=e=>{
+    const button=e.target.closest('button');
+    if(!button) return;
+    state.topic=button.dataset.topic;
+    showPosts();
+  };
   // Index data
   const MEMBER_BY_BIO = Object.create(null);
   const POSTS_BY_BIO = Object.create(null);
@@ -2621,14 +2695,20 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
 
   for (const p of POSTS) {
     p._parsed = parseNoteText(p.s);
+    p.topics=Object.keys(topicRules).filter(key=>topicRules[key].test(p._parsed.prose));
+    if(!p.topics.length) p.topics.push('Other');
     p._domains = Array.from(new Set(p._parsed.links.map((l) => l.domain)));
     p._days = turnaroundDays(p);
     if (POSTS_BY_BIO[p.b]) POSTS_BY_BIO[p.b].push(p);
   }
 
+  for(const m of MEMBERS) {
+    const top=topicCounts(POSTS_BY_BIO[m.b]).find(([label,n])=>n && label!=='Other');
+    m.topTopic=top?.[0] || '';
+  }
   // Application State
   const state = {
-    chamber: 'ALL',
+    topic:null, chamber: 'ALL',
     party: 'ALL',
     stateCode: 'ALL',
     search: '',
@@ -3565,10 +3645,11 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
         const handlesStr = m.ac.map((h) => '@' + h).join(', ');
         const inCmp = state.compareList.includes(m.b);
         return '<tr data-bio="' + m.b + '">' +
-          '<td class="rank-cell">' + rankMap[m.b] + '</td>' +
+          '<td class="rank-cell"><span class="place place-'+rankMap[m.b]+'">' + rankMap[m.b] + '</span></td>' +
           '<td><div class="member-cell">' +
-            '<span class="party-badge party-' + m.p + '">' + m.p + '</span>' +
-            '<div><button class="member-name">' + esc(m.m) + '</button><div class="member-loc">' + esc(locLabel(m)) + '</div></div>' +
+            '<span class="portrait" aria-hidden="true">'+esc(m.m.split(' ').slice(0,2).map(word=>word[0]).join(''))+'<img loading="lazy" alt="" src="https://unitedstates.github.io/images/congress/225x275/'+m.b+'.jpg"></span>' +
+            '<span class="party-badge party-' + m.p + '">' + partyMark(m) + '</span>' +
+            '<div><button class="member-name">' + esc(m.m) + '</button><div class="member-loc">' + esc(locLabel(m)) + (m.topTopic?' · '+esc(m.topTopic):'') + '</div></div>' +
           '</div></td>' +
           '<td><span class="chamber-tag">' + (m.c === 'S' ? 'Senate' : 'House') + '</span></td>' +
           '<td class="handles-cell" title="' + esc(handlesStr) + '">' + esc(handlesStr) + '</td>' +
@@ -3585,6 +3666,12 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
       }).join('');
     }
 
+    tbody.querySelectorAll('.portrait img').forEach(img=>{
+      img.onerror=()=>{
+        if(img.src.includes('unitedstates.github.io')) img.src='https://www.congress.gov/img/member/'+img.closest('tr').dataset.bio.toLowerCase()+'_200.jpg';
+        else img.remove();
+      };
+    });
     tbody.querySelectorAll('tr[data-bio]').forEach((tr) => {
       tr.addEventListener('click', (e) => {
         if (e.target.closest('.compare-mini-btn')) return;
@@ -3676,7 +3763,7 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
       const url = 'https://x.com/'+encodeURIComponent(p.h)+'/status/'+encodeURIComponent(p.tid);
       return `<article>
         <div class="recent-meta">
-          <button class="recent-author" data-bio="${esc(p.b)}"><span class="party-badge party-${esc(p.p)}">${esc(p.p)}</span>${esc(member.m)}</button>
+          <button class="recent-author" data-bio="${esc(p.b)}"><span class="party-badge party-${esc(p.p)}">${partyMark(p)}</span>${esc(member.m)}</button>
           <time datetime="${p.d}">${recentDate.format(new Date(p.d))}</time>
         </div>
         <div class="x-post" data-tweet="${esc(p.tid)}"></div>
@@ -3694,21 +3781,26 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
     const button=e.target.closest('button');
     if(!button) return;
     if(button.dataset.bio) return openDrawer(button.dataset.bio);
+    state.topic=null;
+    showPosts(button.dataset.post);
+  });
+  function showPosts(postId) {
     Object.assign(state,{explorerSearch:'',explorerMonth:null,explorerDomain:null,explorerSort:'newest',explorerLimit:24});
     document.getElementById('explorer-search').value='';
     document.getElementById('explorer-sort').value='newest';
     switchTab('explorer');
     renderAll();
-    const card=document.getElementById('post-'+button.dataset.post);
+    const card=document.getElementById('post-'+postId);
     const target=card || document.getElementById('sec-record');
     target.tabIndex=-1;
     target.focus({preventScroll:true});
     target.scrollIntoView({block:card?'center':'start'});
-  });
+  }
 
   function renderExplorer(fPosts) {
     const q = state.explorerSearch.trim().toLowerCase();
     let list = fPosts.filter((p) => {
+      if(state.topic && !p.topics.includes(state.topic)) return false;
       if (state.explorerMonth && (!p.d || !p.d.startsWith(state.explorerMonth))) return false;
       if (state.explorerDomain && !p._domains.includes(state.explorerDomain)) return false;
       if (q) {
@@ -3731,7 +3823,7 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
 
     // Render active sub-filter chips
     const chipsWrap = document.getElementById('wire-chips');
-    let chipsHtml = '';
+    let chipsHtml = state.topic ? `<span class="filter-chip">${state.topic} <button data-clear="topic" aria-label="Clear topic">×</button></span>` : '';
     if (state.explorerMonth) {
       chipsHtml += '<span class="filter-chip">Month: ' + fmtMonth(state.explorerMonth) + ' <button data-clear="month" aria-label="Clear month">&times;</button></span>';
     }
@@ -3741,6 +3833,7 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
     chipsWrap.innerHTML = chipsHtml;
     chipsWrap.querySelectorAll('button[data-clear]').forEach((b) => {
       b.addEventListener('click', () => {
+        if (b.dataset.clear==='topic') state.topic=null;
         if (b.getAttribute('data-clear') === 'month') state.explorerMonth = null;
         if (b.getAttribute('data-clear') === 'domain') state.explorerDomain = null;
         renderAll();
@@ -3762,7 +3855,7 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
         return '<article id="post-' + esc(p.tid) + '" class="note-card party-border-' + p.p + '">' +
           '<div class="note-card-head">' +
             '<button class="note-author-btn" data-bio="' + p.b + '">' +
-              '<span class="party-badge party-' + p.p + '">' + p.p + '</span>' +
+              '<span class="party-badge party-' + p.p + '">' + partyMark(p) + '</span>' +
               '<div>' +
                 '<div class="member-name">' + esc(m ? m.m : p.b) + '</div>' +
                 '<div class="member-loc">@' + esc(p.h) + ' &middot; ' + esc(m ? locLabel(m) : p.st) + '</div>' +
@@ -3838,8 +3931,8 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
     document.getElementById('drawer-accent').style.background = partyColor(m.p);
     document.getElementById('drawer-name').textContent = m.m;
     document.getElementById('drawer-sub').innerHTML =
-      '<span class="party-badge party-' + m.p + '">' + m.p + '</span>' +
-      '<span>' + PARTY_FULL[m.p] + ' &middot; ' + esc(locLabel(m)) + ' (' + esc(STATE_NAMES[m.st] || m.st) + ')</span>' +
+      '<span class="party-badge party-' + m.p + '">' + partyMark(m) + '</span>' +
+      '<span>' + (caucus.has(m.b)?'Independent · Democratic caucus':PARTY_FULL[m.p]) + ' &middot; ' + esc(locLabel(m)) + ' (' + esc(STATE_NAMES[m.st] || m.st) + ')</span>' +
       '<span class="mono" style="color:var(--ink-3);">Rank #' + m._rank + ' / 533</span>';
 
     document.getElementById('drawer-handles').innerHTML = m.ac.map((h) =>
@@ -4056,7 +4149,7 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
     const lines = ['rank,member,chamber,party,state,district,noted_posts,helpful_notes,proposed_only_posts,conversion_pct,latest_note_date,accounts'];
     fMembers.forEach((m, i) => {
       const dist = m.c === 'S' ? '' : (m.di === 0 ? 'AL' : String(m.di));
-      lines.push([i + 1, m.m, m.c === 'S' ? 'Senate' : 'House', PARTY_FULL[m.p], m.st, dist, m.np, m.cn, m.pp, m._rate.toFixed(1), m.ld || '', m.ac.map((h) => '@' + h).join('; ')].map(csvEsc).join(','));
+      lines.push([i + 1, m.m, m.c === 'S' ? 'Senate' : 'House', PARTY_FULL[caucus.has(m.b)?'I':m.p], m.st, dist, m.np, m.cn, m.pp, m._rate.toFixed(1), m.ld || '', m.ac.map((h) => '@' + h).join('; ')].map(csvEsc).join(','));
     });
     downloadCsv('congress_community_notes_members.csv', lines.join('\n'));
   });
@@ -4068,7 +4161,7 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
       const m = MEMBER_BY_BIO[p.b];
       const dist = p.c === 'S' ? '' : (m && m.di === 0 ? 'AL' : (m ? String(m.di) : ''));
       const url = 'https://x.com/' + p.h + '/status/' + p.tid;
-      lines.push([p.d, m ? m.m : p.b, p.c === 'S' ? 'Senate' : 'House', PARTY_FULL[p.p], p.st, dist, '@' + p.h, p.tid, url, p.n, p.nid, p.nd, decodeEntities(p.s)].map(csvEsc).join(','));
+      lines.push([p.d, m ? m.m : p.b, p.c === 'S' ? 'Senate' : 'House', PARTY_FULL[caucus.has(p.b)?'I':p.p], p.st, dist, '@' + p.h, p.tid, url, p.n, p.nid, p.nd, decodeEntities(p.s)].map(csvEsc).join(','));
     });
     downloadCsv('congress_community_notes_posts.csv', lines.join('\n'));
   });
@@ -4093,6 +4186,7 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
   }
 
   function switchTab(tab) {
+    if(tab==='leaderboard' && state.topic){ state.topic=null; renderAll(); }
     state.tab = tab;
     document.querySelectorAll('.tab-btn').forEach((b) => {
       b.classList.toggle('active', b.getAttribute('data-tab') === tab);
@@ -4123,6 +4217,7 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
 
   const btnReset = document.getElementById('btn-reset');
   btnReset.addEventListener('click', () => {
+    state.topic=null;
     state.chamber = 'ALL';
     state.party = 'ALL';
     state.stateCode = 'ALL';
@@ -4284,12 +4379,13 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
   function renderAll() {
     chamberMenu.value=state.chamber;
     partyMenu.value=state.party;
-    const hasFilter = state.chamber !== 'ALL' || state.party !== 'ALL' || state.stateCode !== 'ALL' || state.search.trim() !== '' || state.explorerMonth !== null || state.explorerDomain !== null;
+    const hasFilter = state.topic || state.chamber !== 'ALL' || state.party !== 'ALL' || state.stateCode !== 'ALL' || state.search.trim() !== '' || state.explorerMonth !== null || state.explorerDomain !== null;
     btnReset.classList.toggle('visible', hasFilter);
 
     const fMembers = getFilteredMembers();
     const fPosts = getFilteredPosts(fMembers);
 
+    renderTopics(fPosts);
     renderLatest(fPosts);
     renderKPIs(fMembers, fPosts);
     renderHemicycle(fMembers);
