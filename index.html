@@ -127,63 +127,6 @@ body {
   padding: 0 28px;
 }
 
-/* Top Broadsheet Rule */
-.edition-bar {
-  border-top: 3px solid var(--ink);
-  border-bottom: 1px solid var(--rule);
-  background: var(--bg);
-  font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink-3);
-}
-
-.edition-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 10px 0;
-  flex-wrap: wrap;
-}
-
-.edition-left {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.edition-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  color: var(--ink);
-  font-weight: 600;
-}
-
-.pulse-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--rep);
-  box-shadow: 0 0 0 3px var(--rep-soft);
-  display: inline-block;
-}
-
-.edition-sep { opacity: 0.4; }
-@media (max-width: 900px) {
-  .edition-sep-hide { display: none; }
-}
-
-.edition-actions {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
-}
-
 /* Buttons */
 .btn {
   appearance: none;
@@ -212,63 +155,12 @@ body {
 }
 .btn-ghost:hover { background: var(--bg-inset); border-color: transparent; color: var(--ink); }
 .btn-sm { font-size: 11.5px; padding: 4px 9px; }
-.btn-ink {
-  background: var(--ink);
-  color: var(--bg);
-  border-color: var(--ink);
-}
-.btn-ink:hover { opacity: 0.9; background: var(--ink); color: var(--bg); }
-
 /* Hero Section */
-header.hero {
-  padding: 36px 0 32px;
-  border-bottom: 1px solid var(--rule);
-  position: relative;
-  overflow: hidden;
-}
-
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.05fr);
   gap: 36px;
   align-items: center;
-}
-
-.hero-eyebrow {
-  font-family: var(--mono);
-  font-size: 11.5px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--gold);
-  font-weight: 600;
-  margin: 0 0 12px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.hero-title {
-  font-family: var(--serif);
-  font-size: clamp(36px, 4.6vw, 58px);
-  font-weight: 600;
-  line-height: 1.04;
-  letter-spacing: -0.025em;
-  margin: 0 0 16px;
-  color: var(--ink);
-}
-
-.hero-title em {
-  font-style: italic;
-  font-weight: 500;
-  color: var(--rep);
-}
-
-.hero-deck {
-  font-size: 16px;
-  line-height: 1.62;
-  color: var(--ink-2);
-  margin: 0 0 26px;
-  max-width: 560px;
 }
 
 /* Hero KPI Grid */
@@ -349,24 +241,6 @@ header.hero {
   background-size: 18px 18px;
 }
 
-.hemi-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 6px;
-  flex-wrap: wrap;
-}
-
-.hemi-title {
-  font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--ink-2);
-  font-weight: 600;
-}
-
 .mini-seg {
   display: inline-flex;
   background: var(--bg-inset);
@@ -418,19 +292,6 @@ header.hero {
   stroke-width: 1.6;
 }
 
-.hemi-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding-top: 8px;
-  border-top: 1px solid var(--rule);
-  margin-top: 4px;
-  font-size: 11.5px;
-  color: var(--ink-3);
-  flex-wrap: wrap;
-}
-
 .hemi-legend {
   display: flex;
   align-items: center;
@@ -452,90 +313,6 @@ header.hero {
 .dot-I { background: var(--ind); }
 .dot-0 { background: var(--rule-strong); }
 
-/* Sticky Command & Filter Bar */
-.command-wrap {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  background: color-mix(in srgb, var(--bg) 90%, transparent);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--rule);
-  box-shadow: 0 4px 20px rgba(23, 22, 20, 0.03);
-}
-
-.command-bar {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 11px 0;
-  flex-wrap: wrap;
-}
-
-.segmented {
-  display: inline-flex;
-  background: var(--bg-inset);
-  border: 1px solid var(--rule);
-  border-radius: 8px;
-  padding: 3px;
-  gap: 2px;
-}
-
-.seg-btn {
-  border: none;
-  background: transparent;
-  color: var(--ink-2);
-  font-family: var(--sans);
-  font-size: 12.5px;
-  font-weight: 600;
-  padding: 5px 11px;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: all 0.15s;
-}
-.seg-btn:hover { color: var(--ink); }
-.seg-btn.active {
-  background: var(--bg-elevated);
-  color: var(--ink);
-  box-shadow: var(--shadow-xs);
-}
-
-.party-pills {
-  display: inline-flex;
-  gap: 5px;
-  flex-wrap: wrap;
-}
-
-.pill {
-  border: 1px solid var(--rule);
-  background: var(--bg-elevated);
-  color: var(--ink-2);
-  font-family: var(--sans);
-  font-size: 12.5px;
-  font-weight: 600;
-  padding: 5px 11px;
-  border-radius: 999px;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  transition: all 0.15s;
-}
-.pill:hover { border-color: var(--ink-3); color: var(--ink); }
-.pill.active { background: var(--ink); color: var(--bg); border-color: var(--ink); }
-.pill[data-party="R"].active { background: var(--rep); border-color: var(--rep); color: #fff; }
-.pill[data-party="D"].active { background: var(--dem); border-color: var(--dem); color: #fff; }
-.pill[data-party="I"].active { background: var(--ind); border-color: var(--ind); color: #fff; }
-.pill.active .dot { background: rgba(255,255,255,0.9); }
-
-.filter-controls {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-left: auto;
-  flex-wrap: wrap;
-}
-
 .ctrl {
   border: 1px solid var(--rule-strong);
   background: var(--bg-elevated);
@@ -550,40 +327,6 @@ header.hero {
 .ctrl:focus {
   border-color: var(--ink);
   box-shadow: 0 0 0 3px var(--gold-soft);
-}
-
-.search-wrap {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-}
-
-.search-wrap input {
-  width: 225px;
-  padding-left: 30px;
-  padding-right: 32px;
-}
-
-.search-icon {
-  position: absolute;
-  left: 10px;
-  color: var(--ink-3);
-  pointer-events: none;
-  font-size: 13px;
-}
-
-.kbd-hint {
-  position: absolute;
-  right: 8px;
-  font-family: var(--mono);
-  font-size: 10px;
-  color: var(--ink-3);
-  border: 1px solid var(--rule-strong);
-  background: var(--bg-inset);
-  border-radius: 4px;
-  padding: 0 5px;
-  line-height: 18px;
-  pointer-events: none;
 }
 
 .reset-btn {
@@ -604,56 +347,7 @@ header.hero {
 .reset-btn.visible { display: inline-flex; }
 .reset-btn:hover { opacity: 0.82; }
 
-/* Sub-nav jump strip */
-.jump-strip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  border-top: 1px solid var(--rule);
-  padding: 7px 0;
-  font-size: 12px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-.jump-strip::-webkit-scrollbar { display: none; }
-
-.jump-links {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  flex-shrink: 0;
-}
-
-.jump-links a {
-  color: var(--ink-3);
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 11.5px;
-  letter-spacing: 0.03em;
-  white-space: nowrap;
-  padding: 2px 0;
-  border-bottom: 2px solid transparent;
-  transition: color 0.15s, border-color 0.15s;
-}
-.jump-links a:hover, .jump-links a.active {
-  color: var(--ink);
-  border-bottom-color: var(--rep);
-}
-
-.active-filter-summary {
-  font-family: var(--mono);
-  font-size: 11px;
-  color: var(--ink-3);
-  white-space: nowrap;
-}
-
 /* Main Sections */
-main.page-main {
-  padding: 32px 0 64px;
-}
-
 .sec-block {
   margin-bottom: 44px;
   scroll-margin-top: 118px;
@@ -768,13 +462,6 @@ main.page-main {
 .viz-grid-2 {
   display: grid;
   grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
-  gap: 18px;
-  margin-bottom: 18px;
-}
-
-.viz-grid-equal {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
   margin-bottom: 18px;
 }
@@ -1553,20 +1240,6 @@ footer.methodology {
   color: var(--ink);
 }
 
-.colophon-bar {
-  margin-top: 32px;
-  padding-top: 16px;
-  border-top: 1px solid var(--rule);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  font-family: var(--mono);
-  font-size: 11px;
-  color: var(--ink-3);
-  flex-wrap: wrap;
-}
-
 /* Slide-over Dossier Drawer */
 .drawer-backdrop {
   position: fixed;
@@ -1866,7 +1539,7 @@ footer.methodology {
 @media (max-width: 1060px) {
   .hero-grid { grid-template-columns: 1fr; }
   .signals-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .viz-grid-2, .viz-grid-equal, .viz-grid-geo { grid-template-columns: 1fr; }
+  .viz-grid-2, .viz-grid-geo { grid-template-columns: 1fr; }
   .posts-grid { grid-template-columns: 1fr; }
 }
 
@@ -1880,8 +1553,6 @@ footer.methodology {
   .signals-grid { grid-template-columns: 1fr; }
   .kpi-strip { grid-template-columns: 1fr 1fr; }
   .method-grid { grid-template-columns: 1fr; }
-  .filter-controls { margin-left: 0; width: 100%; }
-  .search-wrap, .search-wrap input { width: 100%; }
   .drawer-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
@@ -2084,8 +1755,8 @@ body{font:450 16px/1.5 var(--sans);letter-spacing:-.017em}
 .container{width:min(86vw,1160px);padding:0}
 .mast,.key,.filters{display:flex;align-items:center;gap:28px}
 .mast{height:82px;border-bottom:1px solid;font-weight:550}
-.mast strong{margin-right:auto;display:flex;align-items:center;gap:12px}
-.mast strong:before{content:'';background:var(--dem);width:22px;height:22px;border-radius:100%}
+.tagline{margin-right:auto;display:flex;align-items:center;gap:12px}
+.tagline:before{content:'';background:var(--dem);width:22px;height:22px;border-radius:100%}
 .mast a,.mast button,summary{color:inherit;text-decoration:none;cursor:pointer;background:none;border:none;font:inherit;padding:0}
 summary{list-style:none}summary::-webkit-details-marker{display:none}
 .mast a:hover,.mast button:hover,summary:hover,h1 span{color:var(--dem)}
@@ -2119,13 +1790,15 @@ table.leaderboard tbody td{font-size:16px}
 .extra summary{font:500 36px var(--serif);letter-spacing:-.042em;padding:24px 0 6px}
 .extra summary:after{content:'+';float:right}
 .extra[open] summary:after{content:'−'}
-footer{padding:44px 0}
+footer{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:44px 0}
+footer .tagline{color:var(--ink)}
+footer a{color:var(--dem);font-weight:600;white-space:nowrap}
 @media(max-width:950px){
 .container{width:92vw}.mast{gap:16px;font-size:14px}.key{gap:8px;font-size:11px}
 .filters select{padding:0 6px;font-size:13px}
 table.leaderboard :is(th,td):nth-child(9){display:none}}
 @media(max-width:740px){
-.mast{flex-wrap:wrap;height:auto;gap:12px;padding:16px 0;font-size:13px}.mast strong{width:100%}.mast strong:before{width:15px;height:15px}
+.mast{flex-wrap:wrap;height:auto;gap:12px;padding:16px 0;font-size:13px}.tagline{width:100%}.tagline:before{width:15px;height:15px}
 #btn-theme{margin-left:auto;line-height:1}
 .hero-grid{grid-template-columns:1fr;padding:32px 0 24px;gap:25px}
 h1{font-size:20vw}.hero-grid p{margin:4px 0 10px}.hemicycle-card{max-width:450px;width:100%;margin:auto}
@@ -2199,12 +1872,11 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
 </style>
 </head>
 <body>
-<nav class="container mast"><strong>Keeping Congress in Check</strong><a href="#analysis">Analysis</a><a href="#methods">Methodology</a>
+<nav class="container mast"><strong class="tagline">Keeping Congress in Check</strong><a href="#analysis">Analysis</a><a href="#methods">Methodology</a>
 <details class="export"><summary>Download ↓</summary><div><button id="btn-dl-members">Members CSV</button><button id="btn-dl-posts">Posts CSV</button></div></details><button id="btn-theme" aria-label="Toggle dark mode"></button></nav>
 <header class="container hero-grid" id="sec-overview"><div>
 <h1>Poli Noted<span>.</span></h1>
 <p>Tracking Community Notes on X across the U.S. House and Senate.</p>
-<small>Project by <a href="https://x.com/yaeloss" style="color:var(--dem);font-weight:600">@yaeloss</a> · <a href="https://github.com/yaeloss/poli-noted" style="color:var(--dem);font-weight:600">Contribute on GitHub ↗</a></small>
 <div class="jump"><a href="#sec-record">Leaderboard ↓</a><a href="#topics">Topics ↓</a><small id="snapshot-date">Data as of Dec 22, 2026</small></div>
 <div class="kpi-strip" aria-label="Live filtered summary statistics">
         <div class="kpi-tile">
@@ -2474,7 +2146,12 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
         </ul>
       </div>
     </div>
-    </div></details><footer>Poli Noted · 119th U.S. Congress</footer></main>
+    </div></details>
+</main>
+<footer class="container">
+  <strong class="tagline">Keeping Congress in Check</strong>
+  <small>Project by <a href="https://x.com/yaeloss">@yaeloss</a> · <a href="https://github.com/yaeloss/poli-noted">Contribute on GitHub ↗</a></small>
+</footer>
 <!-- Slide-Over Member Dossier Drawer -->
 <div class="drawer-backdrop" id="drawer-backdrop"></div>
 <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Member dossier">
@@ -2677,10 +2354,6 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
     return p === 'R' ? 'var(--rep)' : p === 'D' ? 'var(--dem)' : 'var(--ind)';
   }
 
-  function partySoft(p) {
-    return p === 'R' ? 'var(--rep-soft)' : p === 'D' ? 'var(--dem-soft)' : 'var(--ind-soft)';
-  }
-
   function convRate(m) {
     const denom = m.np + m.pp;
     return denom > 0 ? (100 * m.np) / denom : 0;
@@ -2759,7 +2432,6 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
     party: 'ALL',
     stateCode: 'ALL',
     search: '',
-    hemiMode: 'public',      // 'public' | 'proposed'
     topMetric: 'np',         // 'np' | 'cn' | 'pp'
     mapMode: 'total',        // 'total' | 'party'
     tab: 'leaderboard',      // 'leaderboard' | 'explorer'
@@ -2789,10 +2461,8 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
   if (DATA.meta) {
     const elNotes = document.getElementById('meth-total-notes');
     const elCrh = document.getElementById('meth-total-crh');
-    const elEd = document.getElementById('edition-notes-count');
     if (elNotes) elNotes.textContent = fmt(DATA.meta.xTotalNotes);
     if (elCrh) elCrh.textContent = fmt(DATA.meta.xTotalCrhNotes);
-    if (elEd) elEd.textContent = fmt(DATA.meta.xTotalNotes) + ' Community Notes Indexed';
   }
 
   // Theme management
@@ -2966,13 +2636,8 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
   function renderHemicycle(fMembers) {
     const wrap = document.getElementById('chart-hemicycle');
     const activeSet = new Set(fMembers.map((m) => m.b));
-    const mode = state.hemiMode;
-    const maxVal = mode === 'public' ? 57 : 504;
-
     const activeCount = fMembers.length;
-    const notedInActive = mode === 'public'
-      ? fMembers.filter((m) => m.np > 0).length
-      : fMembers.filter((m) => m.pp > 0).length;
+    const notedInActive = fMembers.filter((m) => m.np > 0).length;
     const pct = activeCount ? ((100 * notedInActive) / activeCount).toFixed(1) : '0.0';
 
     let svg = '<svg viewBox="40 28 440 230" role="img" aria-label="Interactive 533-seat Capitol Hemicycle">';
@@ -2980,14 +2645,14 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
     for (const s of HEMI_SEATS) {
       const m = s.member;
       const inFilter = activeSet.has(m.b);
-      const val = mode === 'public' ? m.np : m.pp;
+      const val = m.np;
       const r=3.55, fill=val ? partyColor(m.p) : 'var(--rule-strong)', op=inFilter ? 1 : .1;
       svg += '<circle class="seat-node" data-bio="' + m.b + '" cx="' + s.x.toFixed(1) + '" cy="' + s.y.toFixed(1) + '" r="' + r.toFixed(2) + '" fill="' + fill + '" opacity="' + op.toFixed(2) + '" />';
     }
 
     // Center podium live readout (compact width to stay well inside inner Senate arc)
     const defSub = fmt(notedInActive) + ' / ' + fmt(activeCount) + ' MEMBERS';
-    const defHint = mode === 'public' ? 'PUBLICLY NOTED' : 'WITH PROPOSALS';
+    const defHint = 'PUBLICLY NOTED';
     svg += '<g id="hemi-podium" pointer-events="none">';
     svg += '<text id="hemi-pod-big" x="260" y="216" text-anchor="middle" font-family="var(--serif)" font-size="27" font-weight="600" fill="var(--ink)">' + pct + '%</text>';
     svg += '<text id="hemi-pod-sub" x="260" y="232" text-anchor="middle" font-family="var(--mono)" font-size="9" font-weight="600" fill="var(--ink-2)">' + defSub + '</text>';
@@ -3005,9 +2670,9 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
     wrap.querySelectorAll('.seat-node').forEach((el) => {
       const m = MEMBER_BY_BIO[el.getAttribute('data-bio')];
       el.addEventListener('mouseenter', (e) => {
-        podBig.textContent = mode === 'public' ? fmt(m.np) : fmt(m.pp);
+        podBig.textContent = fmt(m.np);
         podSub.textContent = m.m.toUpperCase().slice(0, 17);
-        podHint.textContent = m.p + '-' + m.st + ' · ' + (mode === 'public' ? 'NOTED POSTS' : 'PROPOSED');
+        podHint.textContent = m.p + '-' + m.st + ' · NOTED POSTS';
         showTip(e,
           '<div class="tip-title">' + esc(m.m) + ' (' + m.p + '-' + m.st + ')</div>' +
           '<div class="tip-mono">' + esc(locLabel(m)) + ' · Rank #' + m._rank + '</div>' +
@@ -3747,8 +3412,16 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
   // ---------------------------------------------------------------------------
   // 11. LIVE NOTE WIRE (NOTED POSTS EXPLORER)
   // ---------------------------------------------------------------------------
-  function renderNoteBodyHtml(rawText, labelText, noteUrl) {
-    const parsed = parseNoteText(rawText);
+  function postLink(p) {
+    return 'https://x.com/' + encodeURIComponent(p.h) + '/status/' + encodeURIComponent(p.tid);
+  }
+
+  function speedLabel(days) {
+    if (days == null) return '';
+    return days === 0 ? 'Same day' : days === 1 ? '+1 day' : '+' + days + 'd';
+  }
+
+  function renderNoteBodyHtml(parsed, labelText, noteUrl) {
     const chipsHtml = parsed.links.length
       ? '<div class="cite-chips">' + parsed.links.slice(0, 6).map((l) =>
           '<a class="cite-chip" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.domain) + ' &#8599;</a>'
@@ -3807,7 +3480,7 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
     clearTimeout(embedTimer);
     container.innerHTML = latest.map(p=>{
       const member = MEMBER_BY_BIO[p.b];
-      const url = 'https://x.com/'+encodeURIComponent(p.h)+'/status/'+encodeURIComponent(p.tid);
+      const url = postLink(p);
       return `<article>
         <div class="recent-meta">
           <button class="recent-author" data-bio="${esc(p.b)}"><span class="party-badge party-${esc(p.p)}">${partyMark(p)}</span>${esc(member.m)}</button>
@@ -3895,9 +3568,9 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
     } else {
       container.innerHTML = slice.map((p) => {
         const m = MEMBER_BY_BIO[p.b];
-        const postUrl = 'https://x.com/' + encodeURIComponent(p.h) + '/status/' + encodeURIComponent(p.tid);
+        const postUrl = postLink(p);
         const noteUrl = 'https://x.com/i/birdwatch/n/' + encodeURIComponent(p.nid);
-        const speedText = p._days === 0 ? 'Same day' : p._days === 1 ? '+1 day' : (p._days != null ? '+' + p._days + 'd' : '');
+        const speedText = speedLabel(p._days);
 
         return '<article id="post-' + esc(p.tid) + '" class="note-card party-border-' + p.p + '">' +
           '<div class="note-card-head">' +
@@ -3913,7 +3586,7 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
               (speedText ? '<span class="speed-pill">' + speedText + '</span>' : '') +
             '</div>' +
           '</div>' +
-          renderNoteBodyHtml(p.s, 'Rated-Helpful Community Note · ' + (p.nd || p.d || '')) +
+          renderNoteBodyHtml(p._parsed, 'Rated-Helpful Community Note · ' + (p.nd || p.d || '')) +
           '<div class="note-card-foot">' +
             '<div class="note-links">' +
               '<a class="ext-link" href="' + postUrl + '" target="_blank" rel="noopener">View X Post &#8599;</a>' +
@@ -4006,13 +3679,13 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
         '</p></div>';
     } else {
       body.innerHTML = mPosts.map((p) => {
-        const postUrl = 'https://x.com/' + encodeURIComponent(p.h) + '/status/' + encodeURIComponent(p.tid);
+        const postUrl = postLink(p);
         const notes = p.allNotes || [{ id: p.nid, d: p.nd, s: p.s }];
-        const speedText = p._days === 0 ? 'Same day' : p._days === 1 ? '+1 day' : (p._days != null ? '+' + p._days + 'd' : '');
+        const speedText = speedLabel(p._days);
         const notesHtml = notes.map((n, idx) => {
           const nUrl = 'https://x.com/i/birdwatch/n/' + encodeURIComponent(n.id);
           const lbl = (notes.length > 1 ? 'Helpful Note #' + (idx + 1) : 'Rated-Helpful Note') + ' · ' + (n.d || p.d || '');
-          return renderNoteBodyHtml(n.s, lbl, nUrl);
+          return renderNoteBodyHtml(n.s === p.s ? p._parsed : parseNoteText(n.s), lbl, nUrl);
         }).join('');
 
         return '<article class="note-card party-border-' + m.p + '">' +
@@ -4218,17 +3891,11 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
   // ---------------------------------------------------------------------------
   function setChamber(ch) {
     state.chamber = ch;
-    document.querySelectorAll('.seg-btn[data-chamber]').forEach((b) => {
-      b.classList.toggle('active', b.getAttribute('data-chamber') === ch);
-    });
     renderAll();
   }
 
   function setParty(p) {
     state.party = p;
-    document.querySelectorAll('.pill[data-party]').forEach((b) => {
-      b.classList.toggle('active', b.getAttribute('data-party') === p);
-    });
     renderAll();
   }
 
@@ -4242,14 +3909,6 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
     document.getElementById('panel-explorer').classList.toggle('hidden', tab !== 'explorer');
     document.getElementById('leaderboard-controls').classList.toggle('hidden', tab !== 'leaderboard');
   }
-
-  document.querySelectorAll('.seg-btn[data-chamber]').forEach((btn) => {
-    btn.addEventListener('click', () => setChamber(btn.getAttribute('data-chamber')));
-  });
-
-  document.querySelectorAll('.pill[data-party]').forEach((btn) => {
-    btn.addEventListener('click', () => setParty(btn.getAttribute('data-party')));
-  });
 
   stateSelect.addEventListener('change', () => {
     state.stateCode = stateSelect.value;
@@ -4273,18 +3932,7 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
     state.explorerDomain = null;
     stateSelect.value = 'ALL';
     searchInput.value = '';
-    document.querySelectorAll('.seg-btn[data-chamber]').forEach((b) => b.classList.toggle('active', b.getAttribute('data-chamber') === 'ALL'));
-    document.querySelectorAll('.pill[data-party]').forEach((b) => b.classList.toggle('active', b.getAttribute('data-party') === 'ALL'));
     renderAll();
-  });
-
-  // Hemicycle mode toggle
-  document.querySelectorAll('[data-hemi-mode]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      state.hemiMode = btn.getAttribute('data-hemi-mode');
-      document.querySelectorAll('[data-hemi-mode]').forEach((b) => b.classList.toggle('active', b === btn));
-      renderHemicycle(getFilteredMembers());
-    });
   });
 
   // Top 20 metric toggle
@@ -4402,11 +4050,9 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
     const mem = params.get('member');
     if (ch === 'S' || ch === 'H') {
       state.chamber = ch;
-      document.querySelectorAll('.seg-btn[data-chamber]').forEach((b) => b.classList.toggle('active', b.getAttribute('data-chamber') === ch));
     }
     if (pa === 'R' || pa === 'D' || pa === 'I') {
       state.party = pa;
-      document.querySelectorAll('.pill[data-party]').forEach((b) => b.classList.toggle('active', b.getAttribute('data-party') === pa));
     }
     if (st && STATE_NAMES[st]) {
       state.stateCode = st;
