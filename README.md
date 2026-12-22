@@ -1,5 +1,7 @@
 # Poli Noted
 
+[![Poli Noted — Keeping Congress in Check](./poli-noted.jpg)](https://poli-noted.me-182.workers.dev/)
+
 [Open the tracker](https://poli-noted.me-182.workers.dev/) · [Report an issue](https://github.com/yaeloss/poli-noted/issues)
 
 Explore Community Notes on posts by members of the 119th U.S. Congress. Open `index.html` in a browser. No build step or API key is required. X embeds and congressional portraits require an internet connection.
