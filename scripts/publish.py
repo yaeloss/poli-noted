@@ -25,14 +25,19 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 def lookup(endpoint,params):
     url='https://api.x.com/2/'+endpoint+'?'+urllib.parse.urlencode(params)
-    req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['X_BEARER_TOKEN']})
+    token=os.environ.get('X_BEARER_TOKEN','').strip().removeprefix('Bearer ').strip()
+    if not token or not token.isascii() or any(c.isspace() for c in token):
+        raise LookupError('Missing or malformed bearer token')
+    req=urllib.request.Request(url,headers={'Authorization':'Bearer '+token})
     try:
         with urllib.request.build_opener(NoRedirect).open(req,timeout=45) as r:
             result=json.load(r)
     except urllib.error.HTTPError as e:
-        raise SystemExit(f'X lookup failed with HTTP {e.code}. No automatic paid retry.') from None
+        if e.code==401:
+            raise PermissionError('X authentication failed (HTTP 401)') from None
+        raise LookupError(f'X lookup failed with HTTP {e.code}') from None
     if not isinstance(result.get('data',[]),list) or not ('data' in result or 'errors' in result):
-        raise SystemExit('Unexpected X response')
+        raise LookupError('Unexpected X response')
     return result.get('data',[])
 
 def reserve(budget,key,value):
@@ -42,23 +47,31 @@ def reserve(budget,key,value):
     push('Reserve X API lookup allowance',BUDGET)
 
 def map_accounts(accounts,budget):
-    if 'mapping' in budget:
-        return
     handles={h.lower():h for m in seed()['members'] for h in m['ac']}
-    missing=sorted(h for h in handles.values() if h not in accounts and ' (' not in h)
-    if len(missing)>576 or any(not re.fullmatch('[a-zA-Z0-9_]{1,15}',h) for h in missing):
+    # Keep the original batch order across interruptions and never re-bill a successful batch.
+    roster=budget.get('queue')
+    if roster is None:
+        roster=sorted(h for h in handles.values() if h not in accounts and ' (' not in h)
+    if len(roster)>573 or any(not re.fullmatch('[a-zA-Z0-9_]{1,15}',h) for h in roster):
         raise ValueError('Check roster before mapping')
-    reserve(budget,'mapping',len(missing))
-    for i in range(0,len(missing),100):
-        batch=missing[i:i+100]
-        for user in lookup('users/by',{'usernames':','.join(batch)}):
+    budget['queue']=roster
+    for i in range(budget.get('mapping',0),len(roster),100):
+        batch=roster[i:i+100]
+        reserve(budget,'mapping',i+len(batch))
+        try:
+            users=lookup('users/by',{'usernames':','.join(batch)})
+        except PermissionError:
+            budget['mapping']=i  # 401 returned no resources
+            raise
+        for user in users:
             h=handles.get(user['username'].lower())
             uid=user['id']
             if h in batch and uid.isdigit() and uid not in accounts.values():
                 accounts[h]=uid
-        save(ACCOUNTS,accounts)
+        if users:
+            save(ACCOUNTS,accounts)
+            push('Cache public congressional account IDs',ACCOUNTS)
     print('Mapped accounts:',len(accounts))
-    push('Cache public congressional account IDs',ACCOUNTS)
 
 def publish(work,accounts,budget):
     data,state=work['data'],work['state']
@@ -66,14 +79,20 @@ def publish(work,accounts,budget):
     today=dt.datetime.now(dt.timezone.utc).date().isoformat()
     if len(targets)>100 or any(not t.isdigit() for t in targets):
         raise ValueError('Invalid batch')
-    if targets and budget.get('postDay','')<today:
+    if targets and not budget.get('paused') and budget.get('postDay','')<today:
         reserve(budget,'postDay',today)
-        results=lookup('tweets',{'ids':','.join(targets),'tweet.fields':'author_id'})
+        try:
+            results=lookup('tweets',{'ids':','.join(targets),'tweet.fields':'author_id'})
+        except (OSError,LookupError) as error:
+            print('::warning::X unavailable. Publishing free matches only.',type(error).__name__)
+            reserve(budget,'paused',True)
+            results=None
         users={uid:h for h,uid in accounts.items()}
-        for p in results:
+        for p in results or []:
             if p['id'] in targets and p['author_id'] in users:
                 state['matched'][p['id']]=users[p['author_id']]
-        state['checked']=sorted(set(state.get('checked',[]))|set(targets))
+        if results is not None:
+            state['checked']=sorted(set(state.get('checked',[]))|set(targets))
     assemble(data,work['notes'],state['matched'])
     data['meta']['mappedAccounts']=len(accounts)
     save(STATE,state)
@@ -81,11 +100,19 @@ def publish(work,accounts,budget):
     push('Refresh Community Notes for '+data['meta']['dataDate'],STATE,LATEST)
 
 if __name__=='__main__':
-    if not os.environ.get('X_BEARER_TOKEN'):
-        raise SystemExit('Missing X_BEARER_TOKEN')
     accounts=load(ACCOUNTS,{})
     budget=load(BUDGET,{})
-    map_accounts(accounts,budget)
+    if os.environ.get('GITHUB_EVENT_NAME')=='workflow_dispatch':
+        if budget.get('paused'):
+            reserve(budget,'paused',False)
+    if not budget.get('paused'):
+        try:
+            map_accounts(accounts,budget)
+        except (LookupError,OSError) as error:
+            print('::warning::X mapping paused.',type(error).__name__)
+            reserve(budget,'paused',True)
     batch=Path(os.environ['RUNNER_TEMP'])/'batch.json'
     if batch.exists():
         publish(load(batch,{}),accounts,budget)
+    if budget.get('paused') and os.environ.get('GITHUB_EVENT_NAME')=='workflow_dispatch':
+        raise SystemExit('X authorization or lookup failed. Check the bearer token and credits.')

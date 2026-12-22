@@ -39,3 +39,21 @@ class Checks(unittest.TestCase):
         seed=refresh.seed()
         self.assertEqual(len(seed['members']),533)
         self.assertEqual(len({h.lower() for m in seed['members'] for h in m['ac']}),971)
+
+    @patch('publish.save')
+    @patch('publish.push')
+    @patch('publish.lookup',side_effect=PermissionError('401'))
+    def test_denied_mapping(self,lookup,*_):
+        budget={'mapping':0}
+        with self.assertRaises(PermissionError):
+            publish.map_accounts(refresh.load(publish.ACCOUNTS,{}),budget)
+        self.assertEqual(budget['mapping'],0)
+        self.assertEqual(lookup.call_count,1)
+
+    @patch('publish.save')
+    @patch('publish.push')
+    @patch('publish.lookup')
+    def test_free_only(self,lookup,*_):
+        work=dict(data=dict(members=[],posts=[],meta={'dataDate':'2026-12-22'}),notes={},targets=['1'],state=dict(matched={}))
+        publish.publish(work,{},dict(paused=True))
+        lookup.assert_not_called()
