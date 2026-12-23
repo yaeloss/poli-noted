@@ -78,7 +78,7 @@ def inline_post(entry, members):
     return post
 
 
-def resolve_latest(posts, highlights, members, allowed=None, limit=3, archive=None):
+def resolve_featured(posts, highlights, members, allowed=None, archive=None):
     official = {str(p['tid']): p for p in posts}
     archived = {str(p['tid']) for p in (posts if archive is None else archive)}
     allowed_bios = None if allowed is None else set(allowed)
@@ -97,10 +97,15 @@ def resolve_latest(posts, highlights, members, allowed=None, limit=3, archive=No
             continue
         picked.append(post)
         seen.add(tid)
+    return picked
+
+
+def resolve_latest(posts, highlights, members, allowed=None, limit=3, archive=None):
+    featured = resolve_featured(posts, highlights, members, allowed=allowed, archive=archive)
+    seen = {str(p['tid']) for p in featured}
     newest = sorted(
         (p for p in posts if p.get('d') and str(p['tid']) not in seen),
         key=lambda p: (p.get('d') or '', str(p['tid'])),
         reverse=True,
     )
-    latest = picked + newest
-    return latest[:max(limit, len(picked))]
+    return newest[:limit]

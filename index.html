@@ -1843,29 +1843,32 @@ table.leaderboard tbody td,table.leaderboard thead th{padding:12px 4px;font-size
 }
 .compare-mini-btn{white-space:nowrap}.member-name{background:none;border:none;padding:0;text-align:left;color:inherit;cursor:pointer}.member-name:hover{color:var(--dem)}
 
-#latest{padding:26px 0 28px;border-bottom:1px solid var(--ink)}
-#latest header,.recent-meta,.recent-links{display:flex;align-items:center;gap:14px}
-#latest header,.recent-meta{justify-content:space-between}
-#latest h2{margin:0;font:500 clamp(26px,3vw,38px)/1.12 var(--serif);letter-spacing:-.04em}
-#latest button,#latest a{background:none;border:0;padding:0;cursor:pointer;color:var(--dem);text-decoration:none;font:550 14px var(--sans)}
-#latest :is(button,a):hover{text-decoration:underline}
-#recent-posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:20px}
-#recent-posts article{display:flex;flex-direction:column;min-width:0}
-#recent-posts article+article{border-left:1px solid var(--rule-strong);padding-left:22px}
-#latest .recent-author{display:flex;align-items:center;gap:8px;font:500 22px/1.1 var(--serif);letter-spacing:-.03em;color:var(--ink);text-align:left}
+.post-shelf{padding:26px 0 28px;border-bottom:1px solid var(--ink)}
+.post-shelf header,.recent-meta,.recent-links{display:flex;align-items:center;gap:14px}
+.post-shelf header,.recent-meta{justify-content:space-between}
+.post-shelf h2{margin:0;font:500 clamp(26px,3vw,38px)/1.12 var(--serif);letter-spacing:-.04em}
+.post-shelf button,.post-shelf a{background:none;border:0;padding:0;cursor:pointer;color:var(--dem);text-decoration:none;font:550 14px var(--sans)}
+.post-shelf :is(button,a):hover{text-decoration:underline}
+.post-shelf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:20px}
+#featured-posts[data-count="1"]{grid-template-columns:minmax(0,600px)}
+#featured-posts[data-count="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.post-shelf-grid article{display:flex;flex-direction:column;min-width:0}
+.post-shelf-grid article+article{border-left:1px solid var(--rule-strong);padding-left:22px}
+.post-shelf .recent-author{display:flex;align-items:center;gap:8px;font:500 22px/1.1 var(--serif);letter-spacing:-.03em;color:var(--ink);text-align:left}
 .recent-meta time{font-size:13px;white-space:nowrap;color:var(--ink-3)}
-#recent-posts p{margin:10px 0 13px;color:var(--ink-2);font-size:15px;line-height:1.45;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;overflow-wrap:anywhere}
+.post-shelf-grid p{margin:10px 0 13px;color:var(--ink-2);font-size:15px;line-height:1.45;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;overflow-wrap:anywhere}
+#featured-posts p{display:block;-webkit-line-clamp:unset}
 .recent-links{margin-top:auto}
 .x-post{width:100%;max-width:550px;align-self:center}
 .x-post:not(.loaded){height:0;overflow:hidden}
 .x-post.loaded{margin-top:10px}
-@media(min-width:901px) and (max-width:1090px){#recent-posts{gap:10px}#recent-posts article+article{padding-left:10px}}
+@media(min-width:901px) and (max-width:1090px){.post-shelf-grid{gap:10px}.post-shelf-grid article+article{padding-left:10px}}
 @media(max-width:900px){
-#recent-posts{grid-template-columns:1fr;gap:16px;margin-top:16px}
-#recent-posts article+article{border-left:none;border-top:1px solid var(--rule);padding:16px 0 0}
+.post-shelf-grid,#featured-posts[data-count="1"],#featured-posts[data-count="2"]{grid-template-columns:1fr;gap:16px;margin-top:16px}
+.post-shelf-grid article+article{border-left:none;border-top:1px solid var(--rule);padding:16px 0 0}
 #recent-posts p{-webkit-line-clamp:2;margin:7px 0}
-#latest header button{white-space:nowrap}
-#latest{padding:22px 0}}
+.post-shelf header button{white-space:nowrap}
+.post-shelf{padding:22px 0}}
 
 .jump{display:flex;gap:16px;flex-wrap:wrap;margin-top:16px;font-size:14px}
 .jump a,.caucus a{color:var(--dem);text-decoration:none;font-weight:600}
@@ -1951,9 +1954,13 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
 <div class="key"><span><i class="dot dot-D"></i> Democrat</span><span><i class="dot dot-R"></i> Republican</span><span><i class="dot dot-I"></i> Independent</span><span><i class="dot dot-0"></i> No notes</span></div>
 </div></header>
 <main class="container">
-<section id="latest" aria-labelledby="latest-title">
+<section id="featured" class="post-shelf" aria-labelledby="featured-title" hidden>
+<header><h2 id="featured-title">Featured noted posts</h2></header>
+<div id="featured-posts" class="post-shelf-grid"></div>
+</section>
+<section id="latest" class="post-shelf" aria-labelledby="latest-title">
 <header><h2 id="latest-title">Latest noted posts</h2><button id="recent-all">View all ↓</button></header>
-<div id="recent-posts"></div>
+<div id="recent-posts" class="post-shelf-grid"></div>
 </section>
 <section id="sec-record">
 <div class="filters">
@@ -3535,7 +3542,7 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
     return post;
   }
 
-  function resolveLatest(posts) {
+  function resolveFeatured(posts) {
     const official = new Map(posts.map(p => [String(p.tid), p]));
     const allowed = new Set(getFilteredMembers().map(m => m.b));
     const picked = [];
@@ -3549,12 +3556,17 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
       picked.push(post);
       seen.add(tid);
     }
-    const newest = posts.filter(p => p.d && !seen.has(String(p.tid))).sort(newestPost);
-    return picked.concat(newest).slice(0, Math.max(3, picked.length));
+    return picked;
+  }
+
+  function resolveLatest(posts, featured = []) {
+    const seen = new Set(featured.map(p => String(p.tid)));
+    return posts.filter(p => p.d && !seen.has(String(p.tid))).sort(newestPost).slice(0, 3);
   }
 
   const recentDate = new Intl.DateTimeFormat('en-US', {month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
-  let widgetReady, embedTimer;
+  let widgetReady;
+  const embedTimers = new Map();
   function loadXWidgets() {
     if (!widgetReady) {
       widgetReady = new Promise((resolve,reject)=>{
@@ -3582,16 +3594,17 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
     }
   }
 
-  function renderLatest(posts) {
-    const latest = resolveLatest(posts);
-    const container = document.getElementById('recent-posts');
-    document.getElementById('latest').hidden = !latest.length;
+  function renderShelf(sectionId, containerId, list) {
+    const section = document.getElementById(sectionId);
+    const container = document.getElementById(containerId);
+    section.hidden = !list.length;
+    container.dataset.count = String(list.length);
     const theme = document.documentElement.dataset.theme;
-    const key = theme + ':' + latest.map(p=>p.tid).join(',');
+    const key = theme + ':' + list.map(p=>p.tid).join(',');
     if (container.dataset.key === key) return;
     container.dataset.key = key;
-    clearTimeout(embedTimer);
-    container.innerHTML = latest.map(p=>{
+    clearTimeout(embedTimers.get(containerId));
+    container.innerHTML = list.map(p=>{
       const member = MEMBER_BY_BIO[p.b];
       const url = postLink(p);
       return `<article>
@@ -3607,18 +3620,27 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
         <a href="${url}" target="_blank" rel="noopener">View post ↗</a></div>
       </article>`;
     }).join('');
-    embedTimer = setTimeout(()=>{
+    embedTimers.set(containerId, setTimeout(()=>{
       container.querySelectorAll('.x-post').forEach(slot=>embedPost(slot,theme));
-    },200);
+    },200));
   }
 
-  document.getElementById('latest').addEventListener('click',e=>{
-    const button=e.target.closest('button');
-    if(!button) return;
-    if(button.dataset.bio) return openDrawer(button.dataset.bio);
-    state.topic=null;
-    showPosts(button.dataset.post);
-  });
+  function renderLatest(posts) {
+    const featured = resolveFeatured(posts);
+    const latest = resolveLatest(posts, featured);
+    renderShelf('featured', 'featured-posts', featured);
+    renderShelf('latest', 'recent-posts', latest);
+  }
+
+  for (const id of ['featured', 'latest']) {
+    document.getElementById(id).addEventListener('click',e=>{
+      const button=e.target.closest('button');
+      if(!button) return;
+      if(button.dataset.bio) return openDrawer(button.dataset.bio);
+      state.topic=null;
+      showPosts(button.dataset.post);
+    });
+  }
   function showPosts(postId) {
     if (postId && !DATA.posts.some(p => String(p.tid) === String(postId))) {
       const featured = HIGHLIGHTS.find(item => String(item.tid) === String(postId));

@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from highlights import inline_post, load_highlights, parse_highlights, resolve_latest
+from highlights import inline_post, load_highlights, parse_highlights, resolve_featured, resolve_latest
 
 
 MEMBERS = [
@@ -18,16 +18,19 @@ POSTS = [
 
 
 class HighlightChecks(unittest.TestCase):
-    def test_empty_or_invalid_highlights_keep_newest_three(self):
+    def test_empty_or_invalid_highlights_hide_featured_and_keep_newest_three(self):
         self.assertEqual(parse_highlights(None), [])
         self.assertEqual(parse_highlights({'highlights': []}), [])
+        self.assertEqual(resolve_featured(POSTS, [], MEMBERS), [])
         latest = resolve_latest(POSTS, [], MEMBERS)
         self.assertEqual([p['tid'] for p in latest], ['30', '20', '10'])
 
-    def test_pin_existing_post_without_duplicating_newest(self):
+    def test_featured_existing_post_is_excluded_from_latest(self):
         highlights = parse_highlights({'highlights': [{'tid': '30'}]})
+        featured = resolve_featured(POSTS, highlights, MEMBERS)
         latest = resolve_latest(POSTS, highlights, MEMBERS)
-        self.assertEqual([p['tid'] for p in latest], ['30', '20', '10'])
+        self.assertEqual([p['tid'] for p in featured], ['30'])
+        self.assertEqual([p['tid'] for p in latest], ['20', '10'])
 
     def test_inline_highlight_used_until_official_post_arrives(self):
         inline = {
@@ -41,31 +44,37 @@ class HighlightChecks(unittest.TestCase):
             'n': 1,
         }
         highlights = parse_highlights({'highlights': [inline]})
+        featured = resolve_featured(POSTS, highlights, MEMBERS)
         latest = resolve_latest(POSTS, highlights, MEMBERS)
-        self.assertEqual(latest[0]['tid'], '40')
-        self.assertEqual(latest[0]['s'], 'Official archive note text')
-        self.assertEqual([p['tid'] for p in latest[1:]], ['30', '20'])
+        self.assertEqual([p['tid'] for p in featured], ['40'])
+        self.assertEqual(featured[0]['s'], 'Official archive note text')
+        self.assertEqual([p['tid'] for p in latest], ['30', '20', '10'])
 
         official = POSTS + [{
             'tid': '40', 'b': 'W000817', 'h': 'SenWarren', 'd': '2026-12-21',
             'nd': '2026-12-22', 'nid': '99', 's': 'Archived helpful note', 'n': 1,
             'p': 'D', 'st': 'MA', 'c': 'S',
         }]
+        featured = resolve_featured(official, highlights, MEMBERS)
         latest = resolve_latest(official, highlights, MEMBERS)
-        self.assertEqual(latest[0]['tid'], '40')
-        self.assertEqual(latest[0]['s'], 'Archived helpful note')
-        self.assertEqual(latest[0]['nid'], '99')
+        self.assertEqual([p['tid'] for p in featured], ['40'])
+        self.assertEqual(featured[0]['s'], 'Archived helpful note')
+        self.assertEqual(featured[0]['nid'], '99')
+        self.assertEqual([p['tid'] for p in latest], ['30', '20', '10'])
 
     def test_filtered_out_official_post_is_not_replaced_by_inline_fields(self):
         highlights = parse_highlights({'highlights': [{
             'tid': '10', 'b': 'W000817', 'h': 'SenWarren', 'd': '2026-12-13', 's': 'inline fallback'
         }]})
         filtered = [p for p in POSTS if p['b'] != 'W000817']
+        featured = resolve_featured(filtered, highlights, MEMBERS, allowed={'S000033', 'M000194'}, archive=POSTS)
         latest = resolve_latest(filtered, highlights, MEMBERS, allowed={'S000033', 'M000194'}, archive=POSTS)
+        self.assertEqual(featured, [])
         self.assertEqual([p['tid'] for p in latest], ['30', '20'])
 
     def test_incomplete_inline_highlight_is_skipped(self):
         highlights = parse_highlights({'highlights': [{'tid': '40', 'b': 'W000817', 'h': 'SenWarren'}]})
+        self.assertEqual(resolve_featured(POSTS, highlights, MEMBERS), [])
         latest = resolve_latest(POSTS, highlights, MEMBERS)
         self.assertEqual([p['tid'] for p in latest], ['30', '20', '10'])
 
@@ -83,9 +92,10 @@ class HighlightChecks(unittest.TestCase):
         for entry in highlights:
             if entry['tid'] not in official_tids:
                 self.assertIsNotNone(inline_post(entry, members), f'Invalid inline highlight: {entry}')
-        pinned = resolve_latest(posts, highlights, members)
-        self.assertEqual(len({p['tid'] for p in pinned}), len(pinned))
-        self.assertEqual([p['tid'] for p in pinned[:len(highlights)]], [h['tid'] for h in highlights])
+        featured = resolve_featured(posts, highlights, members)
+        latest = resolve_latest(posts, highlights, members)
+        self.assertEqual([p['tid'] for p in featured], [h['tid'] for h in highlights])
+        self.assertTrue({p['tid'] for p in featured}.isdisjoint({p['tid'] for p in latest}))
 
         inline_only = [h for h in highlights if h['tid'] not in official_tids]
         if inline_only:
@@ -96,7 +106,7 @@ class HighlightChecks(unittest.TestCase):
                 's': 'Archived helpful note from the official dump', 'n': 1,
                 'p': first['p'], 'st': first['st'], 'c': first['c'],
             }]
-            replaced = resolve_latest(official, highlights, members)
+            replaced = resolve_featured(official, highlights, members)
             matched = next(p for p in replaced if p['tid'] == first['tid'])
             self.assertEqual(matched['s'], 'Archived helpful note from the official dump')
             self.assertEqual(matched['nid'], '9999999999999999999')
