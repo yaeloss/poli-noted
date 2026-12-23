@@ -7,6 +7,7 @@ from names import apply_display_names
 BASE = '2026-12-22'
 LATEST = Path('data/latest.json')
 STATE = Path('scripts/state.json')
+DAILY_POST_LOOKUPS = 500
 def load(path, default):
     return json.loads(path.read_text()) if path.exists() else default
 
@@ -141,7 +142,7 @@ def prepare(root,work):
     free=free_authors(root,candidates,{uid:h for h,uid in accounts.items()})
     known.update({t:h for t,h in free.items() if h})
     pending=sorted(set(candidates)-set(free)-seen,key=int,reverse=True)
-    targets=pending[:100]
+    targets=pending[:DAILY_POST_LOOKUPS]
     relevant=set(known)|set(targets)
     meta.update(dataDate=date,xTotalNotes=total,xTotalCrhNotes=count)
     work.write_text(json.dumps(dict(data=data,state=state,targets=targets,pending=len(pending),

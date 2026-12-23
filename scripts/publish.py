@@ -2,11 +2,12 @@
 import datetime as dt
 import json, os, re, subprocess, urllib.parse, urllib.request, urllib.error
 from pathlib import Path
-from refresh import LATEST, STATE, seed, load, assemble
+from refresh import LATEST, STATE, seed, load, assemble, DAILY_POST_LOOKUPS
 from names import apply_display_names
 
 ACCOUNTS=Path('scripts/accounts.json')
 BUDGET=Path('scripts/budget.json')
+POST_LOOKUP_BATCH=100
 
 def save(path,obj):
     path.parent.mkdir(exist_ok=True)
@@ -47,6 +48,32 @@ def reserve(budget,key,value):
     save(BUDGET,budget)
     push('Reserve X API lookup allowance',BUDGET)
 
+def reserved_posts(budget,today):
+    day=budget.get('postDay','')
+    if day<today:
+        return []
+    if day>today:
+        raise ValueError('Invalid post budget')
+    # A same-day reservation from the previous one-shot cap has no ID list.
+    if 'posts' not in budget:
+        return None
+    posts=budget['posts']
+    if (not isinstance(posts,list) or len(posts)>DAILY_POST_LOOKUPS or len(set(posts))!=len(posts)
+            or any(not isinstance(t,str) or not t.isdigit() for t in posts)):
+        raise ValueError('Invalid post budget')
+    return posts
+
+def reserve_posts(budget,today,batch):
+    posts=[] if budget.get('postDay')!=today else list(budget.get('posts') or [])
+    if not batch or len(batch)>POST_LOOKUP_BATCH or len(posts)+len(batch)>DAILY_POST_LOOKUPS:
+        raise ValueError('Daily post lookup budget exceeded')
+    if any(t in posts for t in batch):
+        raise ValueError('Daily post lookup budget exceeded')
+    budget['postDay']=today
+    budget['posts']=posts+batch
+    save(BUDGET,budget)
+    push('Reserve X API lookup allowance',BUDGET)
+
 def map_accounts(accounts,budget):
     handles={h.lower():h for m in seed()['members'] for h in m['ac']}
     # Keep the original batch order across interruptions and never re-bill a successful batch.
@@ -78,22 +105,30 @@ def publish(work,accounts,budget):
     data,state=work['data'],work['state']
     targets=work['targets']
     today=dt.datetime.now(dt.timezone.utc).date().isoformat()
-    if len(targets)>100 or any(not t.isdigit() for t in targets):
+    if len(targets)>DAILY_POST_LOOKUPS or any(not t.isdigit() for t in targets):
         raise ValueError('Invalid batch')
-    if targets and not budget.get('paused') and budget.get('postDay','')<today:
-        reserve(budget,'postDay',today)
-        try:
-            results=lookup('tweets',{'ids':','.join(targets),'tweet.fields':'author_id'})
-        except (OSError,LookupError) as error:
-            print('::warning::X unavailable. Publishing free matches only.',type(error).__name__)
-            reserve(budget,'paused',True)
-            results=None
-        users={uid:h for h,uid in accounts.items()}
-        for p in results or []:
-            if p['id'] in targets and p['author_id'] in users:
-                state['matched'][p['id']]=users[p['author_id']]
-        if results is not None:
-            state['checked']=sorted(set(state.get('checked',[]))|set(targets))
+    if targets and not budget.get('paused'):
+        reserved=reserved_posts(budget,today)
+        if reserved is not None:
+            remaining=DAILY_POST_LOOKUPS-len(reserved)
+            seen=set(reserved)
+            todo=[t for t in targets if t not in seen][:remaining]
+            users={uid:h for h,uid in accounts.items()}
+            checked=set(state.get('checked',[]))
+            for i in range(0,len(todo),POST_LOOKUP_BATCH):
+                batch=todo[i:i+POST_LOOKUP_BATCH]
+                reserve_posts(budget,today,batch)
+                try:
+                    results=lookup('tweets',{'ids':','.join(batch),'tweet.fields':'author_id'})
+                except (OSError,LookupError) as error:
+                    print('::warning::X unavailable. Publishing free matches only.',type(error).__name__)
+                    reserve(budget,'paused',True)
+                    break
+                for p in results or []:
+                    if p['id'] in batch and p['author_id'] in users:
+                        state['matched'][p['id']]=users[p['author_id']]
+                checked.update(batch)
+            state['checked']=sorted(checked)
     assemble(data,work['notes'],state['matched'])
     apply_display_names(data)
     data['meta']['mappedAccounts']=len(accounts)
