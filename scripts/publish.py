@@ -3,6 +3,7 @@ import datetime as dt
 import json, os, re, subprocess, urllib.parse, urllib.request, urllib.error
 from pathlib import Path
 from refresh import LATEST, STATE, seed, load, assemble
+from names import apply_display_names
 
 ACCOUNTS=Path('scripts/accounts.json')
 BUDGET=Path('scripts/budget.json')
@@ -94,6 +95,7 @@ def publish(work,accounts,budget):
         if results is not None:
             state['checked']=sorted(set(state.get('checked',[]))|set(targets))
     assemble(data,work['notes'],state['matched'])
+    apply_display_names(data)
     data['meta']['mappedAccounts']=len(accounts)
     save(STATE,state)
     save(LATEST,data)

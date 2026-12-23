@@ -2,6 +2,7 @@
 import collections, csv, datetime as dt, json, os, shutil, tempfile, time
 from pathlib import Path
 import urllib.request, urllib.error, zipfile
+from names import apply_display_names
 
 BASE = '2026-12-22'
 LATEST = Path('data/latest.json')
@@ -10,7 +11,7 @@ def load(path, default):
     return json.loads(path.read_text()) if path.exists() else default
 
 def seed():
-    return json.loads(Path('index.html').read_text().split('id="congress-data" type="application/json">')[1].split('</script>')[0])
+    return apply_display_names(json.loads(Path('index.html').read_text().split('id="congress-data" type="application/json">')[1].split('</script>')[0]))
 
 def download(url, dest):
     for attempt in range(3):
@@ -122,7 +123,7 @@ def assemble(data,by_post,known):
         m.update(np=len(group),cn=sum(p['n'] for p in group),ld=max((p['d'] for p in group),default=''))
 
 def prepare(root,work):
-    data=load(LATEST,seed())
+    data=apply_display_names(load(LATEST,seed()))
     meta=data['meta']
     date=fetch(root,meta['dataDate'])
     if not date:

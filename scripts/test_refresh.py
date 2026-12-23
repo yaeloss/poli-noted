@@ -39,6 +39,8 @@ class Checks(unittest.TestCase):
         seed=refresh.seed()
         self.assertEqual(len(seed['members']),533)
         self.assertEqual(len({h.lower() for m in seed['members'] for h in m['ac']}),971)
+        sanders=next(m for m in seed['members'] if m['b']=='S000033')
+        self.assertEqual(sanders['m'],'Bernie Sanders')
 
     @patch('publish.save')
     @patch('publish.push')
