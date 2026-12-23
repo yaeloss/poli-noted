@@ -8,7 +8,7 @@ Explore Community Notes on posts by members of the 119th U.S. Congress. Open `in
 
 ## Data and updates
 
-[Refresh Poli Noted](https://github.com/yaeloss/poli-noted/actions/workflows/refresh.yml) checks for new X archives daily at 14:37 UTC. The live page reads `data/latest.json` from the public main branch, caches successful updates and falls back to the embedded December 22, 2026 edition. Opening the HTML directly offline uses the bundled edition. Data updates need no Cloudflare credentials or redeployment.
+[Refresh Poli Noted](https://github.com/yaeloss/poli-noted/actions/workflows/refresh.yml) checks for new X archives twice daily at 08:37 and 16:37 UTC. The live page reads `data/latest.json` from the public main branch, caches successful updates and falls back to the embedded December 22, 2026 edition. Opening the HTML directly offline uses the bundled edition. Data updates need no Cloudflare credentials or redeployment.
 
 Featured noted posts live in `data/highlights.json`, are fetched independently of the archive date, and render in a dedicated "Featured noted posts" section above "Latest noted posts". Use `{"highlights":[{"tid":"POST_ID"}]}` to feature a post already in `data/latest.json`. For a post that is not in the official archive yet, include `tid`, `b` or `h`, `d`, and the verified note text `s` (plus optional `nid`, `nd`, and `n`). When the official `latest.json` entry appears, that record replaces the inline fields. An empty list hides the featured section and leaves the newest three noted posts unchanged. Highlight edits need no Cloudflare redeployment.
 
