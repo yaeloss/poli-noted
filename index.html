@@ -3438,7 +3438,7 @@ table.leaderboard th[data-sort=np] .sort-arrow{font-size:10px}
           '<td><div class="member-cell">' +
             '<span class="portrait" aria-hidden="true">'+esc(m.m.split(' ').slice(0,2).map(word=>word[0]).join(''))+'<img loading="lazy" alt="" src="https://unitedstates.github.io/images/congress/225x275/'+m.b+'.jpg"></span>' +
             '<span class="party-badge party-' + m.p + '">' + partyMark(m) + '</span>' +
-            '<div><button class="member-name">' + esc(m.m) + '</button><div class="member-loc">' + esc(locLabel(m)) + (m.topTopic?' · '+esc(m.topTopic):'') + '</div></div>' +
+            '<div><button class="member-name">' + esc(m.m) + '</button><div class="member-loc">' + esc(locLabel(m)) + '</div></div>' +
           '</div></td>' +
           '<td><span class="chamber-tag">' + (m.c === 'S' ? 'Senate' : 'House') + '</span></td>' +
           '<td class="handles-cell" title="' + esc(handlesStr) + '">' + esc(handlesStr) + '</td>' +
