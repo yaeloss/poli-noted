@@ -1,11 +1,19 @@
 {
   "highlights": [
     {
+      "tid": "2135804599239934418",
+      "b": "S001150",
+      "h": "SenAdamSchiff",
+      "d": "2026-12-23",
+      "s": "U.S. ice cream prices fell over the past year, per BLS data. Average ice cream was $5.74 per half-gallon in Nov 2026, down 6.4% from $6.14 in Nov 2025. https://fred.stlouisfed.org/series/APU0000710411 https://data.bls.gov/timeseries/APU0000710411/",
+      "n": 1
+    },
+    {
       "tid": "2135531675501072428",
       "b": "C001095",
       "h": "SenTomCotton",
       "d": "2026-12-23",
-      "s": "The pictured NVIDIA module came from a Russian drone in Ukraine. The NYT traced chips reaching Iran through intermediaries. Earlier investigations also found Texas Instruments, Micron and Analog Devices components in Iranian Shahed drones. https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html https://www.iphronline.org/wp-content/uploads/2023/07/Report-drones-final_3.07.pdf#page=31",
+      "s": "These are NVIDIA Jetson Orin edge modules (kits are $466.81 at Walmart). They are classified under ECCN 5A992.c, a classification that isn't covered by Cotton's cited Export Controls Modernization Act, which targets advanced datacenter hardware. https://www.walmart.com/ip/945-13766-0000-000-NVIDIA-Jetson-Orin-Nano-Developer-Kit/2719583090 https://developer.nvidia.com/embedded/faq#:~:text=The%20ECCN%20is%205A992.C https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html#:~:text=EXCLUSION.%E2%80%94The%20term,a%20data%20center",
       "n": 1
     },
     {
