@@ -29,3 +29,5 @@ Fork this repo, edit a branch, and open a pull request. For data corrections inc
 Original code and documentation are available under the [MIT License](LICENSE). Third-party data, X content and images remain subject to their own terms. Newsreader and DM Sans retain the SIL Open Font License notices embedded in the HTML. Portraits use [United States congressional images](https://github.com/unitedstates/images) and [Congress.gov](https://www.congress.gov/), matched by Bioguide ID.
 
 Project by [@yaeloss](https://x.com/yaeloss).
+
+[yael.ca](https://yael.ca)
