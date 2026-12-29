@@ -47,14 +47,21 @@ class CongressChecks(unittest.TestCase):
         self.assertEqual(sum(1 for m in members if m['c'] == 'S'), 100)
         self.assertEqual(sum(1 for m in members if m['c'] == 'H'), 435)
         untracked = [m for m in members if not m.get('tracked')]
-        self.assertEqual(len(untracked), 124)
+        newly_tracked = [m for m in members if m.get('tracked') and m['b'] not in {row['b'] for row in self.archive['members']}]
+        self.assertEqual(len(untracked), 22)
+        self.assertEqual(len(newly_tracked), 102)
+        self.assertEqual(sum(1 for m in members if m.get('tracked')), 513)
         for member in untracked:
             self.assertEqual(member['ac'], [])
             self.assertIsNone(member['np'])
             self.assertIsNone(member['cn'])
             self.assertIsNone(member['pp'])
+        for member in newly_tracked:
+            self.assertTrue(member['ac'])
+            self.assertIsNone(member['np'])
+            self.assertIsNone(member['cn'])
         self.assertEqual(len(self.current['posts']), 465)
-        self.assertEqual(sum(m['np'] for m in members if m.get('tracked')), 465)
+        self.assertEqual(sum(m['np'] for m in members if isinstance(m.get('np'), int)), 465)
 
     def test_continuing_members_keep_handles_and_history(self):
         archive = {m['b']: m for m in self.archive['members']}
@@ -89,8 +96,7 @@ class CongressChecks(unittest.TestCase):
 
     def test_candidate_handles_are_unverified_and_separate(self):
         self.assertFalse(self.candidates['verified'])
-        self.assertEqual(len(self.candidates['members']), 45)
-        tracked_handles = {h.lower() for m in self.current['members'] for h in m.get('ac') or []}
+        tracked_handles = {h.lower().split(' (')[0] for m in self.current['members'] for h in m.get('ac') or []}
         current = {m['b']: m for m in self.current['members']}
         for row in self.candidates['members']:
             self.assertFalse(row['verified'])
@@ -99,6 +105,12 @@ class CongressChecks(unittest.TestCase):
             self.assertEqual(member['ac'], [])
             for handle in row['handles']:
                 self.assertNotIn(handle.lower(), tracked_handles)
+        verified_handles = {
+            'marypeltola', 'elaine luriava'.replace(' ', ''), 'jerrycarl', 'claireforqueens', 'voteojeda2020'
+        }
+        remaining = {handle.lower() for row in self.candidates['members'] for handle in row['handles']}
+        self.assertTrue(verified_handles.isdisjoint(remaining))
+        self.assertEqual(self.candidates['members'], [])
 
     def test_minnesota_change_waits_until_january_4(self):
         pending = self.current['pendingChanges']
@@ -155,9 +167,41 @@ class CongressChecks(unittest.TestCase):
         for row in self.candidates['members']:
             for handle in row['handles']:
                 self.assertNotIn(handle.lower(), handles)
+        self.assertNotIn('marypeltola', handles)
         self.assertEqual(self.budget['mapping'], 573)
         self.assertEqual(len(self.budget['queue']), 573)
         self.assertIn('posts', self.budget)
+
+    def test_verified_accounts_are_mapped_without_excluded_or_archived_ids(self):
+        accounts = json.loads((ROOT / 'scripts/accounts.json').read_text())
+        verified = json.loads((ROOT / 'data/verified-accounts-120.json').read_text())
+        current = {m['b']: m for m in self.current['members']}
+        active = 0
+        archived = []
+        for entry in verified['members']:
+            member = current[entry['id']]
+            excluded = {(row.get('handle') or '').lower() for row in entry.get('excluded') or []}
+            for account in entry.get('accounts') or []:
+                handle = account['handle']
+                self.assertNotIn(handle.lower(), excluded)
+                if account['status'] == 'archived':
+                    archived.append(handle)
+                    self.assertIn(handle + ' (archived)', member['ac'])
+                    self.assertNotIn(handle, accounts)
+                else:
+                    active += 1
+                    self.assertIn(handle, member['ac'])
+                    self.assertEqual(accounts[handle], account['id'])
+            for handle in excluded:
+                self.assertNotIn(handle, {h.lower().split(' (')[0] for h in member['ac']})
+                # An excluded handle may already belong to another member, such as RepTiffany.
+        self.assertEqual(active, 106)
+        self.assertEqual(sorted(archived), ['Governor_LePage', 'RepColinAllred', 'RepJerryCarl'])
+        self.assertEqual(len(accounts), 1053)
+        luria = current['L000591']
+        self.assertFalse(luria['tracked'])
+        self.assertEqual(luria['ac'], [])
+        self.assertIsNone(luria['np'])
 
     def test_redistricted_continuing_members_keep_archive_districts(self):
         archive = {m['b']: m for m in self.archive['members']}

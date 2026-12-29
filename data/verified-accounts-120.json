@@ -1,0 +1,2944 @@
+{
+  "checked": "2026-12-29",
+  "pull_request": "https://github.com/yaeloss/poli-noted/pull/1",
+  "source": "Live X profiles read through free built-in public X reads, cross-checked against campaign or government websites, Wikipedia, and Wikidata.",
+  "applied": false,
+  "summary": {
+    "new_members": 124,
+    "members_with_verified_accounts": 102,
+    "members_with_nonarchived_verified_accounts": 101,
+    "verified_nonarchived_accounts": 106,
+    "archived_accounts": 3,
+    "newly_covered_without_previous_candidates": 58,
+    "previous_candidates_without_verified_accounts": [
+      "Elaine Luria"
+    ],
+    "missing": [
+      "Pia Dandiya",
+      "Oliver Gilbert",
+      "Jim Kingston",
+      "John Cowan",
+      "Chris McGowan",
+      "Gabe Firment",
+      "Blake Miguez",
+      "Teresa Benitez-Thompson",
+      "Zack Mullock",
+      "Cyril Jefferson",
+      "Don Leonard",
+      "Paige Cognetti",
+      "Wes Climer",
+      "Marty Jackley",
+      "Charlie Hatcher",
+      "Johnny Garrett",
+      "Brent Taylor",
+      "Leticia Gutierrez",
+      "Katy Padilla Stout",
+      "Jace Yarbrough",
+      "Jon Bonck",
+      "Elaine Luria"
+    ],
+    "senators_covered": 12
+  },
+  "members": [
+    {
+      "id": "P000619",
+      "name": "Mary Peltola",
+      "state": "AK",
+      "chamber": "Senate",
+      "district": null,
+      "accounts": [
+        {
+          "handle": "MaryPeltola",
+          "id": "1514353565510164482",
+          "profile": "https://x.com/MaryPeltola",
+          "display_name": "Mary Peltola",
+          "bio": "Fisherman. Alaskan. Senator-elect fighting to unrig the system and put Alaska first. \n\nFish, Family, Freedom. 🐟❤️🇺🇸",
+          "profile_links": [
+            "http://www.marypeltola.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q13562231",
+            "https://marypeltola.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-il-s-s-juliana-stratton",
+      "name": "Juliana Stratton",
+      "state": "IL",
+      "chamber": "Senate",
+      "district": null,
+      "accounts": [
+        {
+          "handle": "LtGovStratton",
+          "id": "1084818625578627072",
+          "profile": "https://x.com/LtGovStratton",
+          "display_name": "Lt. Governor Juliana Stratton",
+          "bio": "Official account of Illinois’ 48th Lt. Governor. Advancing justice and uplifting women + girls across Illinois. Our only way forward is together. she/her.",
+          "profile_links": [
+            "https://linktr.ee/LtGovStratton"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q27787878"
+          ],
+          "status": "verified"
+        },
+        {
+          "handle": "JulianaStratton",
+          "id": "897208139430457344",
+          "profile": "https://x.com/JulianaStratton",
+          "display_name": "Juliana Stratton",
+          "bio": "Mom of four, Illinois Lt. Governor, Senator-Elect. \n\nGiving the people what they want.",
+          "profile_links": [
+            "https://linktr.ee/julianaforillinois"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q27787878",
+            "https://julianastratton.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ia-s-s-josh-turek",
+      "name": "Josh Turek",
+      "state": "IA",
+      "chamber": "Senate",
+      "district": null,
+      "accounts": [
+        {
+          "handle": "turek4iowa",
+          "id": "1499859440786456578",
+          "profile": "https://x.com/turek4iowa",
+          "display_name": "Josh Turek",
+          "bio": "Iowa House Rep. 4x Paralympian, 2x Gold Medalist in wheelchair basketball. Disability advocate.\n\nReady to be Iowa's next U.S. Senator.",
+          "profile_links": [
+            "http://turek4iowa.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q108470940",
+            "https://turek4iowa.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ks-s-s-adam-hamilton",
+      "name": "Adam Hamilton",
+      "state": "KS",
+      "chamber": "Senate",
+      "district": null,
+      "accounts": [
+        {
+          "handle": "Hamilton4Kansas",
+          "id": "2047137499537956864",
+          "profile": "https://x.com/Hamilton4Kansas",
+          "display_name": "Adam Hamilton",
+          "bio": "LaVon’s husband. Father. Grandfather. Pastor of the Church of Resurrection. Senator-elect from Kansas. Account managed by campaign team.",
+          "profile_links": [
+            "http://www.hamiltonforkansas.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q4679181"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-me-s-s-troy-jackson",
+      "name": "Troy Jackson",
+      "state": "ME",
+      "chamber": "Senate",
+      "district": null,
+      "accounts": [
+        {
+          "handle": "TroyJackson207",
+          "id": "1003712331493335040",
+          "profile": "https://x.com/TroyJackson207",
+          "display_name": "Troy Jackson",
+          "bio": "Mainer by birth. Logger by trade. With your help, Senator for the people.",
+          "profile_links": [
+            "http://www.jacksonformaine.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q7846807",
+            "https://jacksonformaine.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "sambrodey",
+          "status": "excluded",
+          "reason": "Website or reference links to another account or institution."
+        }
+      ]
+    },
+    {
+      "id": "n120-mi-s-s-abdul-el-sayed",
+      "name": "Abdul El-Sayed",
+      "state": "MI",
+      "chamber": "Senate",
+      "district": null,
+      "accounts": [
+        {
+          "handle": "AbdulElSayed",
+          "id": "35516339",
+          "profile": "https://x.com/AbdulElSayed",
+          "display_name": "Dr. Abdul El-Sayed",
+          "bio": "U.S. Senator-elect for Michigan. It shouldn't be THIS hard to get by. Michigan born and raised. Girl Dad. Doctor.",
+          "profile_links": [
+            "http://abdulforsenate.com/"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q25752879"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-mn-s-s-peggy-flanagan",
+      "name": "Peggy Flanagan",
+      "state": "MN",
+      "chamber": "Senate",
+      "district": null,
+      "accounts": [
+        {
+          "handle": "peggyflanagan",
+          "id": "15059667",
+          "profile": "https://x.com/peggyflanagan",
+          "display_name": "Peggy Flanagan",
+          "bio": "Mom, Auntie, organizer, Senator-elect for MN. \n\nMy Ojibwe name is Gizhiiwewidamookwe = Speaks in a Loud and Clear Voice Woman. Serving the many, not the money.",
+          "profile_links": [
+            "https://peggyflanagan.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q21662866"
+          ],
+          "status": "verified"
+        },
+        {
+          "handle": "LtGovFlanagan",
+          "id": "1064636307257860096",
+          "profile": "https://x.com/LtGovFlanagan",
+          "display_name": "Lt. Governor Peggy Flanagan",
+          "bio": "Mom, wife, organizer, former State Rep, Anishinaabekwe. Lt. Governor of Minnesota. Working together across lines of difference to get things done. #OneMinnesota",
+          "profile_links": [
+            "https://mn.gov/governor"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q21662866"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ms-s-s-scott-colom",
+      "name": "Scott Colom",
+      "state": "MS",
+      "chamber": "Senate",
+      "district": null,
+      "accounts": [
+        {
+          "handle": "scott_colom",
+          "id": "1958903510847954947",
+          "profile": "https://x.com/scott_colom",
+          "display_name": "Scott Colom",
+          "bio": "Christian. Father. Husband. 7th generation Mississippian. Senator-Elect. #MississippiMatters",
+          "profile_links": [
+            "http://scottcolom.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q115492489",
+            "https://scottcolom.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "colomsw",
+          "status": "unavailable",
+          "reason": "Could not find user with usernames: [colomsw]."
+        }
+      ]
+    },
+    {
+      "id": "n120-mt-s-s-kurt-alme",
+      "name": "Kurt Alme",
+      "state": "MT",
+      "chamber": "Senate",
+      "district": null,
+      "accounts": [
+        {
+          "handle": "KurtAlme",
+          "id": "2029336920728449024",
+          "profile": "https://x.com/KurtAlme",
+          "display_name": "Kurt Alme",
+          "bio": "Native Montanan. Prosecutor. Budget Watchdog. Community Servant.",
+          "profile_links": [
+            "http://almeforsenate.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q40342099"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-nc-s-s-roy-cooper",
+      "name": "Roy Cooper",
+      "state": "NC",
+      "chamber": "Senate",
+      "district": null,
+      "accounts": [
+        {
+          "handle": "RoyCooperNC",
+          "id": "1712960918",
+          "profile": "https://x.com/RoyCooperNC",
+          "display_name": "Roy Cooper",
+          "bio": "Father and Husband. Carolina Hurricanes Fan. 75th Governor of North Carolina. North Carolina’s next U.S. Senator.",
+          "profile_links": [
+            "http://roycooper.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q7372694",
+            "https://roycooper.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-sc-s-s-annie-andrews",
+      "name": "Annie Andrews",
+      "state": "SC",
+      "chamber": "Senate",
+      "district": null,
+      "accounts": [
+        {
+          "handle": "AnnieAndrewsMD",
+          "id": "3698187494",
+          "profile": "https://x.com/AnnieAndrewsMD",
+          "display_name": "Dr. Annie Andrews",
+          "bio": "Mom. Pediatrician. Senator-elect from the Great State of South Carolina.",
+          "profile_links": [
+            "https://DrAnnieAndrews.com/"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q90094834"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-s-s-james-talarico",
+      "name": "James Talarico",
+      "state": "TX",
+      "chamber": "Senate",
+      "district": null,
+      "accounts": [
+        {
+          "handle": "jamestalarico",
+          "id": "77098233",
+          "profile": "https://x.com/jamestalarico",
+          "display_name": "James Talarico",
+          "bio": "Former middle school teacher, Presbyterian seminarian, and Senator-elect from Texas fighting to take power back for working people.",
+          "profile_links": [
+            "http://linktr.ee/JamesTalarico"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q100742942",
+            "https://jamestalarico.com/"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "TexasHouse",
+          "status": "excluded",
+          "reason": "Website or reference links to another account or institution."
+        }
+      ]
+    },
+    {
+      "id": "C001054",
+      "name": "Jerry Carl",
+      "state": "AL",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "RepJerryCarl",
+          "id": "1341091420439015424",
+          "profile": "https://x.com/RepJerryCarl",
+          "display_name": "Archive: Rep. Jerry Carl",
+          "bio": "Represented Alabama’s First Congressional District in Congress from 2021-2025.",
+          "profile_links": [],
+          "sources": [
+            "https://twitter.com/repjerrycarl",
+            "https://en.wikipedia.org/wiki/Jerry_Carl"
+          ],
+          "status": "archived"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "jerrycarl",
+          "status": "excluded",
+          "reason": "This account now displays the name jerry loreto and has an empty bio; do not attribute it to Jerry Carl."
+        }
+      ]
+    },
+    {
+      "id": "n120-az-h-1-amish-shah",
+      "name": "Amish Shah",
+      "state": "AZ",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "DrAmishShah",
+          "id": "2889026285",
+          "profile": "https://x.com/DrAmishShah",
+          "display_name": "Amish Shah, MD",
+          "bio": "ER Physician | Congressman-elect for #AZ01 | Former AZ State Rep | Lowering Costs, Protecting Healthcare & Safeguarding Our Water",
+          "profile_links": [
+            "https://www.amishforarizona.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q60736979",
+            "https://amishforarizona.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-az-h-5-mark-lamb",
+      "name": "Mark Lamb",
+      "state": "AZ",
+      "chamber": "House",
+      "district": "5",
+      "accounts": [
+        {
+          "handle": "sherifflamb1",
+          "id": "4102541472",
+          "profile": "https://x.com/sherifflamb1",
+          "display_name": "Sheriff Mark Lamb",
+          "bio": "God, Family, Freedom. Retired Pinal County Sheriff and Congressman-Elect for Arizona CD5",
+          "profile_links": [
+            "https://marklamb.us"
+          ],
+          "sources": [
+            "https://sherifflamb.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-az-h-6-joanna-mendoza",
+      "name": "JoAnna Mendoza",
+      "state": "AZ",
+      "chamber": "House",
+      "district": "6",
+      "accounts": [
+        {
+          "handle": "Mendoza4AZ",
+          "id": "1160419318351351809",
+          "profile": "https://x.com/Mendoza4AZ",
+          "display_name": "JoAnna Mendoza",
+          "bio": "Proud Mom. Marine Veteran. Rural Arizonan. Congresswoman-elect for #AZ06. 🌵 🏜️",
+          "profile_links": [
+            "https://linktr.ee/mendoza4congress"
+          ],
+          "sources": [
+            "https://joannamendoza.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ca-h-1-mike-mcguire",
+      "name": "Mike McGuire",
+      "state": "CA",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "ilike_mike",
+          "id": "64295441",
+          "profile": "https://x.com/ilike_mike",
+          "display_name": "Mike McGuire",
+          "bio": "State Senator. Candidate for Congress. Erika’s husband. Dad to Connor and Gertrude the Wonder Pug.",
+          "profile_links": [
+            "http://www.votemikemcguire.com"
+          ],
+          "sources": [
+            "https://www.votemikemcguire.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ca-h-4-eric-jones",
+      "name": "Eric Jones",
+      "state": "CA",
+      "chamber": "House",
+      "district": "4",
+      "accounts": [
+        {
+          "handle": "ericjones_us",
+          "id": "1956150763694252045",
+          "profile": "https://x.com/ericjones_us",
+          "display_name": "Eric Jones",
+          "bio": "Congressman-elect for California’s 4th. Working to fight corruption, lower costs, and protect our future. No corporate PACs. No special interests.",
+          "profile_links": [
+            "https://www.linktr.ee/ericjonesforcongress"
+          ],
+          "sources": [
+            "https://ericjones.us"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ca-h-6-richard-pan",
+      "name": "Richard Pan",
+      "state": "CA",
+      "chamber": "House",
+      "district": "6",
+      "accounts": [
+        {
+          "handle": "DrPanMD",
+          "id": "246961837",
+          "profile": "https://x.com/DrPanMD",
+          "display_name": "Dr. Richard Pan 🇺🇸",
+          "bio": "Pediatrician, Educator, Former State Senator, Small Business Owner. Congressman-elect in CA-06.",
+          "profile_links": [
+            "http://drpanforcongress.com"
+          ],
+          "sources": [
+            "https://drrichardpan.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ca-h-11-scott-wiener",
+      "name": "Scott Wiener",
+      "state": "CA",
+      "chamber": "House",
+      "district": "11",
+      "accounts": [
+        {
+          "handle": "Scott_Wiener",
+          "id": "26703365",
+          "profile": "https://x.com/Scott_Wiener",
+          "display_name": "Senator Scott Wiener",
+          "bio": "6’7” California State Senator 🏳️‍🌈 ✡️\nCongressman-Elect for San Francisco 🇺🇸\nPolicy nerd & chronic legislative overachiever 🤓",
+          "profile_links": [
+            "https://linktr.ee/scottwiener"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q7437504",
+            "https://sd11.senate.ca.gov",
+            "https://scottwiener.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ca-h-22-randy-villegas",
+      "name": "Randy Villegas",
+      "state": "CA",
+      "chamber": "House",
+      "district": "22",
+      "accounts": [
+        {
+          "handle": "Villegas_CA22",
+          "id": "2264739169",
+          "profile": "https://x.com/Villegas_CA22",
+          "display_name": "Randy Villegas",
+          "bio": "Congressman-elect for CA-22. Educator, auto repair shop owner, and son of the Central Valley fighting for working families\nhttps://t.co/dqBlmIO1QD",
+          "profile_links": [
+            "http://randy.vote/donate"
+          ],
+          "sources": [
+            "https://villegasforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "ZavalaA",
+          "status": "excluded",
+          "reason": "Website or reference links to another account or institution."
+        }
+      ]
+    },
+    {
+      "id": "n120-ca-h-26-jacqui-irwin",
+      "name": "Jacqui Irwin",
+      "state": "CA",
+      "chamber": "House",
+      "district": "26",
+      "accounts": [
+        {
+          "handle": "jacquiirwin",
+          "id": "37149107",
+          "profile": "https://x.com/jacquiirwin",
+          "display_name": "Jacqui Irwin",
+          "bio": "Candidate for CA 26 covering portions of Ventura County; Oxnard, Thousand Oaks, Camarillo, Moorpark and portions of LA County; Calabasas, Agoura, Westlake",
+          "profile_links": [
+            "http://www.jacquiirwin.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q18687938",
+            "https://jacquiirwin.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ca-h-34-angela-gonzales-torres",
+      "name": "Angela Gonzales-Torres",
+      "state": "CA",
+      "chamber": "House",
+      "district": "34",
+      "accounts": [
+        {
+          "handle": "Angela4CA",
+          "id": "1909311283750440960",
+          "profile": "https://x.com/Angela4CA",
+          "display_name": "Angela Gonzales-Torres",
+          "bio": "Congresswoman-Elect for CA-34. \nSomos el corazón de Los Angeles.",
+          "profile_links": [
+            "http://angela4congress.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q141322192",
+            "https://angela4congress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "S001153",
+      "name": "Hilda Solis",
+      "state": "CA",
+      "chamber": "House",
+      "district": "38",
+      "accounts": [
+        {
+          "handle": "HildaSolis",
+          "id": "2377732207",
+          "profile": "https://x.com/HildaSolis",
+          "display_name": "Hilda Solis",
+          "bio": "Los Angeles County Supervisor proudly representing the First District. Former U.S. Secretary of Labor.",
+          "profile_links": [
+            "http://facebook.com/hildasolis"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q50610"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ca-h-48-marni-von-wilpert",
+      "name": "Marni von Wilpert",
+      "state": "CA",
+      "chamber": "House",
+      "district": "48",
+      "accounts": [
+        {
+          "handle": "marnivonwilpert",
+          "id": "2802072711",
+          "profile": "https://x.com/marnivonwilpert",
+          "display_name": "Marni von Wilpert for Congress",
+          "bio": "Congresswoman-elect in #CA48 fighting for our country 🗽🏳️‍🌈  • San Diego City Councilmember 🏝 • Former Deputy City Attorney ⚖️ • Peace Corps Alumna 🌍",
+          "profile_links": [
+            "http://marnivonwilpert.com"
+          ],
+          "sources": [
+            "https://www.marnivonwilpert.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "lgbtequalitypac",
+          "status": "excluded",
+          "reason": "Website or reference links to another account or institution."
+        }
+      ]
+    },
+    {
+      "id": "n120-co-h-1-melat-kiros",
+      "name": "Melat Kiros",
+      "state": "CO",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "MelatKirosCO",
+          "id": "1786238824646946816",
+          "profile": "https://x.com/MelatKirosCO",
+          "display_name": "Melat Kiros for Congress, CO-1",
+          "bio": "Recovering Lawyer | PhD Student | Barista | Democratic Congresswoman-Elect, CO-1 | @justicedems, @dsadenver, & @coworkingfam",
+          "profile_links": [
+            "https://linktr.ee/kirosforco"
+          ],
+          "sources": [
+            "https://kirosforco.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-co-h-4-eileen-laubacher",
+      "name": "Eileen Laubacher",
+      "state": "CO",
+      "chamber": "House",
+      "district": "4",
+      "accounts": [
+        {
+          "handle": "EileenforCO",
+          "id": "1918340566988779524",
+          "profile": "https://x.com/EileenforCO",
+          "display_name": "Rear Admiral Eileen Laubacher",
+          "bio": "(Ret.) U.S. Navy Admiral and Congresswoman-Elect for Colorado's 4th congressional district.",
+          "profile_links": [
+            "https://secure.actblue.com/donate/laubacher_social?refcode=tw"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q58822141",
+            "https://eileenforcolorado.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-co-h-5-jessica-killin",
+      "name": "Jessica Killin",
+      "state": "CO",
+      "chamber": "House",
+      "district": "5",
+      "accounts": [
+        {
+          "handle": "killinforco",
+          "id": "1081221588559761408",
+          "profile": "https://x.com/killinforco",
+          "display_name": "Jessica Killin",
+          "bio": "Fourth-Generation Coloradan, Mom, Army veteran, proud American. Democrat running to flip CO-05. Let’s bring character and courage back to Congress!",
+          "profile_links": [
+            "http://killinforcolorado.com/win"
+          ],
+          "sources": [
+            "https://www.killinforcolorado.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-co-h-8-manny-rutinel",
+      "name": "Manny Rutinel",
+      "state": "CO",
+      "chamber": "House",
+      "district": "8",
+      "accounts": [
+        {
+          "handle": "MannyRutinel",
+          "id": "35383188",
+          "profile": "https://x.com/MannyRutinel",
+          "display_name": "Manny Rutinel",
+          "bio": "Congressman-elect guided by the facts to hold Trump accountable, lower costs, & protect Medicaid | Former McDonald's Cashier | Views my own",
+          "profile_links": [
+            "https://mannyforcolorado.com/win"
+          ],
+          "sources": [
+            "https://mannyforcolorado.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ct-h-1-luke-bronin",
+      "name": "Luke Bronin",
+      "state": "CT",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "LukeBronin",
+          "id": "4116724876",
+          "profile": "https://x.com/LukeBronin",
+          "display_name": "Luke Bronin",
+          "bio": "Dad, veteran, former Hartford Mayor, Congressman-elect in CT-01.",
+          "profile_links": [
+            "https://broninforcongress.com/"
+          ],
+          "sources": [
+            "https://broninforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-fl-h-2-austin-rogers",
+      "name": "Austin Rogers",
+      "state": "FL",
+      "chamber": "House",
+      "district": "2",
+      "accounts": [
+        {
+          "handle": "rogersforfl",
+          "id": "2011961910158315520",
+          "profile": "https://x.com/rogersforfl",
+          "display_name": "Austin Rogers",
+          "bio": "Proverbs 3:5-6 • Husband, Dad, Florida Man • Congressman-elect (Florida’s 2nd District)",
+          "profile_links": [
+            "https://secure.winred.com/rogers-for-florida/save-america"
+          ],
+          "sources": [
+            "https://rogersforflorida.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-fl-h-7-ryan-elijah",
+      "name": "Ryan Elijah",
+      "state": "FL",
+      "chamber": "House",
+      "district": "7",
+      "accounts": [
+        {
+          "handle": "RyanElijah",
+          "id": "36957386",
+          "profile": "https://x.com/RyanElijah",
+          "display_name": "Ryan Elijah",
+          "bio": "Congressman-elect for Florida’s 7th District. Christian. Former Emmy-winning anchor and NFL sideline reporter.",
+          "profile_links": [
+            "http://www.ElijahforCongress.com"
+          ],
+          "sources": [
+            "https://elijahforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-fl-h-11-joe-strada",
+      "name": "Joe Strada",
+      "state": "FL",
+      "chamber": "House",
+      "district": "11",
+      "accounts": [
+        {
+          "handle": "VoteStrada",
+          "id": "2064061151999066112",
+          "profile": "https://x.com/VoteStrada",
+          "display_name": "Joe Strada",
+          "bio": "America First conservative. Businessman, not a career politician. Running for Congress to secure the border, cut spending, and defend Florida values.",
+          "profile_links": [
+            "http://votestrada.com"
+          ],
+          "sources": [
+            "https://votestrada.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-fl-h-16-sydney-gruters",
+      "name": "Sydney Gruters",
+      "state": "FL",
+      "chamber": "House",
+      "district": "16",
+      "accounts": [
+        {
+          "handle": "SydneyGrutersFL",
+          "id": "2059111898382041089",
+          "profile": "https://x.com/SydneyGrutersFL",
+          "display_name": "Sydney Gruters For Congress",
+          "bio": "Conservative leader | Mother of three | 20+ years serving Southwest Florida | Running for Congress in Florida’s 16th District 🇺🇸",
+          "profile_links": [],
+          "sources": [
+            "https://grutersforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-fl-h-19-jim-schwartzel",
+      "name": "Jim Schwartzel",
+      "state": "FL",
+      "chamber": "House",
+      "district": "19",
+      "accounts": [
+        {
+          "handle": "JimSchwartzel",
+          "id": "1892033509822431234",
+          "profile": "https://x.com/JimSchwartzel",
+          "display_name": "Jim Schwartzel for Congress",
+          "bio": "Family Man. Business Owner. Proud Floridian.\nAmerica First Patriot Running to Fight for FL-19!",
+          "profile_links": [
+            "https://www.jimforcongress.com/"
+          ],
+          "sources": [
+            "https://www.jimforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-fl-h-22-pia-dandiya",
+      "name": "Pia Dandiya",
+      "state": "FL",
+      "chamber": "House",
+      "district": "22",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-fl-h-24-oliver-gilbert",
+      "name": "Oliver Gilbert",
+      "state": "FL",
+      "chamber": "House",
+      "district": "24",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-ga-h-1-jim-kingston",
+      "name": "Jim Kingston",
+      "state": "GA",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-ga-h-10-houston-gaines",
+      "name": "Houston Gaines",
+      "state": "GA",
+      "chamber": "House",
+      "district": "10",
+      "accounts": [
+        {
+          "handle": "houstongaines",
+          "id": "58114015",
+          "profile": "https://x.com/houstongaines",
+          "display_name": "Houston Gaines",
+          "bio": "State Representative. Running for Congress (GA-10). Go Dawgs! \n\nThis is not an official state government account.",
+          "profile_links": [
+            "http://houstongaines.com"
+          ],
+          "sources": [
+            "https://houstongaines.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ga-h-11-john-cowan",
+      "name": "John Cowan",
+      "state": "GA",
+      "chamber": "House",
+      "district": "11",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-ga-h-13-jasmine-clark",
+      "name": "Jasmine Clark",
+      "state": "GA",
+      "chamber": "House",
+      "district": "13",
+      "accounts": [
+        {
+          "handle": "jasmineforga",
+          "id": "1929178080301740032",
+          "profile": "https://x.com/jasmineforga",
+          "display_name": "Rep. Dr. Jasmine Clark",
+          "bio": "Mom. Scientist. State Representative. Congresswoman-Elect for Georgia's 13th District.",
+          "profile_links": [
+            "http://jasmine4ga.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q59209397",
+            "https://www.jasmine4ga.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-il-h-2-donna-miller",
+      "name": "Donna Miller",
+      "state": "IL",
+      "chamber": "House",
+      "district": "2",
+      "accounts": [
+        {
+          "handle": "Donna4Congress",
+          "id": "1942937440773181440",
+          "profile": "https://x.com/Donna4Congress",
+          "display_name": "Donna Miller",
+          "bio": "Democratic Nominee for Illinois Congressional District 02",
+          "profile_links": [
+            "http://donnaforcongress.com"
+          ],
+          "sources": [
+            "https://donnaforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-il-h-4-patty-garcia",
+      "name": "Patty García",
+      "state": "IL",
+      "chamber": "House",
+      "district": "4",
+      "accounts": [
+        {
+          "handle": "PattyforIL",
+          "id": "1987205876936286215",
+          "profile": "https://x.com/PattyforIL",
+          "display_name": "Patty García",
+          "bio": "Democrat for Congress, IL-04 | Hija de inmigrantes 🇲🇽 | Southwest Side, union home | Fighting for working families",
+          "profile_links": [
+            "http://pattyforillinois.com"
+          ],
+          "sources": [
+            "https://pattyforillinois.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-il-h-7-la-shawn-ford",
+      "name": "La Shawn Ford",
+      "state": "IL",
+      "chamber": "House",
+      "district": "7",
+      "accounts": [
+        {
+          "handle": "FordLaShawnK",
+          "id": "28945952",
+          "profile": "https://x.com/FordLaShawnK",
+          "display_name": "Rep. La Shawn K Ford",
+          "bio": "Illinois State Representative",
+          "profile_links": [
+            "http://lashawnford.com"
+          ],
+          "sources": [
+            "https://lashawnford.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "B001253",
+      "name": "Melissa Bean",
+      "state": "IL",
+      "chamber": "House",
+      "district": "8",
+      "accounts": [
+        {
+          "handle": "Melissabeanil08",
+          "id": "1965469074298916864",
+          "profile": "https://x.com/Melissabeanil08",
+          "display_name": "Melissa Bean for Congress",
+          "bio": "Member-Elect for Illinois’ 8th Congressional District",
+          "profile_links": [
+            "http://melissabeanforcongress.com"
+          ],
+          "sources": [
+            "https://melissabeanforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-il-h-9-daniel-biss",
+      "name": "Daniel Biss",
+      "state": "IL",
+      "chamber": "House",
+      "district": "9",
+      "accounts": [
+        {
+          "handle": "DanielBiss",
+          "id": "7912512",
+          "profile": "https://x.com/DanielBiss",
+          "display_name": "Daniel Biss",
+          "bio": "Dad, husband, progressive leader, & fighter for working folks. Let’s take on the billionaire class together",
+          "profile_links": [
+            "http://danielbiss.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q3013758",
+            "https://danielbiss.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-in-h-5-j-d-ford",
+      "name": "J. D. Ford",
+      "state": "IN",
+      "chamber": "House",
+      "district": "5",
+      "accounts": [
+        {
+          "handle": "SenatorJDFord",
+          "id": "1060921275684700160",
+          "profile": "https://x.com/SenatorJDFord",
+          "display_name": "Senator J.D. Ford",
+          "bio": "The Official account of State Senator J.D. Ford. Sen. Ford represents District 29 which encompasses portions of Boone, Hamilton, and Marion counties.  (he/him)",
+          "profile_links": [
+            "https://www.indianasenatedemocrats.org/senators/s29/"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q58755278"
+          ],
+          "status": "verified"
+        },
+        {
+          "handle": "jdford4congress",
+          "id": "2177361738",
+          "profile": "https://x.com/jdford4congress",
+          "display_name": "JD Ford",
+          "bio": "Two-time Indiana state senator who's ready to take my service to Washington.\n\nhe/him",
+          "profile_links": [
+            "http://www.electjdford.com"
+          ],
+          "sources": [
+            "https://www.electjdford.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ia-h-1-christina-bohannan",
+      "name": "Christina Bohannan",
+      "state": "IA",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "BohannanIowa",
+          "id": "1255198692367388672",
+          "profile": "https://x.com/BohannanIowa",
+          "display_name": "Christina Bohannan",
+          "bio": "Congresswoman-elect in #IA01. Mom, law professor, former state representative, and former engineer.",
+          "profile_links": [
+            "http://bohannanforcongress.com"
+          ],
+          "sources": [
+            "https://bohannanforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "bohannanfor85",
+          "status": "unavailable",
+          "reason": "Could not find user with usernames: [bohannanfor85]."
+        }
+      ]
+    },
+    {
+      "id": "n120-ia-h-2-lindsay-james",
+      "name": "Lindsay James",
+      "state": "IA",
+      "chamber": "House",
+      "district": "2",
+      "accounts": [
+        {
+          "handle": "Lindsay4Iowa",
+          "id": "861289199135227904",
+          "profile": "https://x.com/Lindsay4Iowa",
+          "display_name": "Lindsay James",
+          "bio": "Congresswoman-elect. Mom, chaplain, and state lawmaker. Driven by my faith to build a better IA-02",
+          "profile_links": [
+            "https://linktr.ee/lindsayforiowa"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q85776738",
+            "https://lindsayforiowa.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ia-h-3-sarah-trone-garriott",
+      "name": "Sarah Trone Garriott",
+      "state": "IA",
+      "chamber": "House",
+      "district": "3",
+      "accounts": [
+        {
+          "handle": "SarahforIowa",
+          "id": "1144212414302445569",
+          "profile": "https://x.com/SarahforIowa",
+          "display_name": "Sarah Trone Garriott",
+          "bio": "Mom, Minister, Public Servant, Congresswoman-elect for Iowa’s 3rd District",
+          "profile_links": [
+            "http://www.sarahforiowa.com"
+          ],
+          "sources": [
+            "https://sarahforiowa.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ia-h-4-chris-mcgowan",
+      "name": "Chris McGowan",
+      "state": "IA",
+      "chamber": "House",
+      "district": "4",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-ky-h-4-ed-gallrein",
+      "name": "Ed Gallrein",
+      "state": "KY",
+      "chamber": "House",
+      "district": "4",
+      "accounts": [
+        {
+          "handle": "EdGallrein",
+          "id": "1979269067560431616",
+          "profile": "https://x.com/EdGallrein",
+          "display_name": "Ed Gallrein",
+          "bio": "Navy SEAL Captain 🇺🇸 | 3 Bronze Stars & the Combat Parachute Badge w/ a Bronze Star | 5th-Gen KY Farmer | Fighting to deliver America First results for KY-4th",
+          "profile_links": [
+            "http://www.edgallrein.com"
+          ],
+          "sources": [
+            "https://edgallrein.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ky-h-6-zach-dembo",
+      "name": "Zach Dembo",
+      "state": "KY",
+      "chamber": "House",
+      "district": "6",
+      "accounts": [
+        {
+          "handle": "ZachDemboKY",
+          "id": "1945550782629384192",
+          "profile": "https://x.com/ZachDemboKY",
+          "display_name": "Zach Dembo",
+          "bio": "Navy JAG. Prosecutor. 9th Generation Kentuckian. Congressman-elect.",
+          "profile_links": [
+            "https://linktr.ee/zachdembo"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q141808919",
+            "https://zachdembo.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-la-h-5-gabe-firment",
+      "name": "Gabe Firment",
+      "state": "LA",
+      "chamber": "House",
+      "district": "5",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-la-h-6-blake-miguez",
+      "name": "Blake Miguez",
+      "state": "LA",
+      "chamber": "House",
+      "district": "6",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-me-h-2-paul-lepage",
+      "name": "Paul LePage",
+      "state": "ME",
+      "chamber": "House",
+      "district": "2",
+      "accounts": [
+        {
+          "handle": "Governor_LePage",
+          "id": "637143497",
+          "profile": "https://x.com/Governor_LePage",
+          "display_name": "Paul R. LePage",
+          "bio": "The official tweets of Maine's 74th Governor, Paul R. LePage, (2011-2019). This account is being archived. Follow him @PaulRLePage1.",
+          "profile_links": [
+            "http://www.maine.gov/governor"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q881196",
+            "https://maine.gov/governor/lepage"
+          ],
+          "status": "archived"
+        },
+        {
+          "handle": "PaulRLePage1",
+          "id": "1079750218206326784",
+          "profile": "https://x.com/PaulRLePage1",
+          "display_name": "Paul R. LePage",
+          "bio": "74th Governor of Maine, husband to Ann.",
+          "profile_links": [],
+          "sources": [
+            "https://x.com/Governor_LePage"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-md-h-5-adrian-boafo",
+      "name": "Adrian Boafo",
+      "state": "MD",
+      "chamber": "House",
+      "district": "5",
+      "accounts": [
+        {
+          "handle": "AdrianBoafoMD",
+          "id": "1922042651731263488",
+          "profile": "https://x.com/AdrianBoafoMD",
+          "display_name": "Delegate Adrian Boafo",
+          "bio": "Maryland State Delegate | Congressman-Elect in #MD05 | Running to stand up for Marylanders and fight #ForThePeople | Former Vice-Mayor of @CityofBowie",
+          "profile_links": [],
+          "sources": [
+            "https://adrianboafo.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ma-h-6-dan-koh",
+      "name": "Dan Koh",
+      "state": "MA",
+      "chamber": "House",
+      "district": "6",
+      "accounts": [
+        {
+          "handle": "dank",
+          "id": "16976132",
+          "profile": "https://x.com/dank",
+          "display_name": "Dan Koh",
+          "bio": "A dad fighting back against Trump and lowering costs for his neighbors. Here to show what Democrats CAN do. Congressman-Elect in #MA06.",
+          "profile_links": [
+            "http://www.kohforcongress.com"
+          ],
+          "sources": [
+            "https://kohforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-mi-h-4-sean-mccann",
+      "name": "Sean McCann",
+      "state": "MI",
+      "chamber": "House",
+      "district": "4",
+      "accounts": [
+        {
+          "handle": "SeanAMcCann",
+          "id": "64216447",
+          "profile": "https://x.com/SeanAMcCann",
+          "display_name": "Sean McCann 🇺🇸",
+          "bio": "Congressman-elect for MI-04.\nFather. Husband. State Senator. Michigan born and raised. WMU grad.\nMoving Michigan forward, delivering for you.",
+          "profile_links": [
+            "http://seanmccannforcongress.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q16213620"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "MISenDems",
+          "status": "excluded",
+          "reason": "Website or reference links to another account or institution."
+        }
+      ]
+    },
+    {
+      "id": "n120-mi-h-7-william-lawrence",
+      "name": "William Lawrence",
+      "state": "MI",
+      "chamber": "House",
+      "district": "7",
+      "accounts": [
+        {
+          "handle": "WeWillMi",
+          "id": "776416297148096513",
+          "profile": "https://x.com/WeWillMi",
+          "display_name": "William Lawrence",
+          "bio": "Organizer, Coalition-Builder & Congressman-elect in #MI07. YES to Good Housing and Healthcare for All. NO to Billionaires Tax Breaks and Endless Wars.",
+          "profile_links": [
+            "https://wewill2026.com/"
+          ],
+          "sources": [
+            "https://wewill2026.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "wewill2026",
+          "status": "unavailable",
+          "reason": "Could not find user with usernames: [wewill2026]."
+        }
+      ]
+    },
+    {
+      "id": "n120-mi-h-10-christina-hines",
+      "name": "Christina Hines",
+      "state": "MI",
+      "chamber": "House",
+      "district": "10",
+      "accounts": [
+        {
+          "handle": "cbhines586",
+          "id": "1650652682753826819",
+          "profile": "https://x.com/cbhines586",
+          "display_name": "Christina Hines",
+          "bio": "Working Mom of 3 👦👦👧\n#1 Macomb County Super Fan🏡\nSourdough enthusiast (since before it was cool) 🥖😎\nFormer Prosecutor running for Congress 🗳️",
+          "profile_links": [
+            "http://christinahinesforcongress.com"
+          ],
+          "sources": [
+            "https://www.christinahinesforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-mi-h-11-jeremy-moss",
+      "name": "Jeremy Moss",
+      "state": "MI",
+      "chamber": "House",
+      "district": "11",
+      "accounts": [
+        {
+          "handle": "JeremyAllenMoss",
+          "id": "1587256842",
+          "profile": "https://x.com/JeremyAllenMoss",
+          "display_name": "Jeremy Moss",
+          "bio": "Congressman-elect for MI-11 | Michigan Senate President Pro Tem | Former State Rep & City Councilman | Aspiring @MsPattiPatti background singer",
+          "profile_links": [
+            "http://votejeremymoss.com"
+          ],
+          "sources": [
+            "https://votejeremymoss.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-mi-h-13-donavan-mckinney",
+      "name": "Donavan McKinney",
+      "state": "MI",
+      "chamber": "House",
+      "district": "13",
+      "accounts": [
+        {
+          "handle": "DonavanMI13",
+          "id": "1916226007436320768",
+          "profile": "https://x.com/DonavanMI13",
+          "display_name": "Donavan McKinney",
+          "bio": "Husband. Father. ΦΒΣ. Congressman-Elect #MI13. Always with the People.",
+          "profile_links": [
+            "https://secure.actblue.com/donate/mckinney-soc?refcode=tw_bio"
+          ],
+          "sources": [
+            "https://www.donavanforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-mn-h-1-jake-johnson",
+      "name": "Jake Johnson",
+      "state": "MN",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "JakeJohnsonMN",
+          "id": "1907845776921022464",
+          "profile": "https://x.com/JakeJohnsonMN",
+          "display_name": "Jake Johnson",
+          "bio": "Father to 4, brother to 10, and math teacher of 20 years. Running for Congress to bring down costs, take on corruption, and invest in small towns across #MN01.",
+          "profile_links": [
+            "http://jakejohnsonforcongress.com"
+          ],
+          "sources": [
+            "https://www.jakejohnsonforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "meredithllee",
+          "status": "excluded",
+          "reason": "Website or reference links to another account or institution."
+        }
+      ]
+    },
+    {
+      "id": "n120-mn-h-2-matt-little",
+      "name": "Matt Little",
+      "state": "MN",
+      "chamber": "House",
+      "district": "2",
+      "accounts": [
+        {
+          "handle": "LittleCongress",
+          "id": "230268979",
+          "profile": "https://x.com/LittleCongress",
+          "display_name": "Matt Little For Congress (MN-02)",
+          "bio": "Mostly a Dad. Congressman-elect for Minnesota’s Second Congressional District",
+          "profile_links": [
+            "https://littleforcongress.com/"
+          ],
+          "sources": [
+            "https://littleforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-mo-h-2-fred-wellman",
+      "name": "Fred Wellman",
+      "state": "MO",
+      "chamber": "House",
+      "district": "2",
+      "accounts": [
+        {
+          "handle": "FPWellman",
+          "id": "42518865",
+          "profile": "https://x.com/FPWellman",
+          "display_name": "Fred Wellman",
+          "bio": "Congressman Elect for MO-2. Democracy advocate. Army combat vet. Host of @OnDemocracyPod and ‘In the Hot Seat’ on @meidastouch.",
+          "profile_links": [
+            "https://www.wellmanformo.com/"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q131344046"
+          ],
+          "status": "verified"
+        },
+        {
+          "handle": "WellmanForMO",
+          "id": "1957481325994057728",
+          "profile": "https://x.com/WellmanForMO",
+          "display_name": "WellmanForMO",
+          "bio": "Democrat, Veteran, Entrepreneur, and Father with a lifelong career of service. Congressman-elect for #MO02",
+          "profile_links": [
+            "https://linktr.ee/WellmanforMO"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q131344046",
+            "https://www.wellmanformo.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-mo-h-6-chris-stigall",
+      "name": "Chris Stigall",
+      "state": "MO",
+      "chamber": "House",
+      "district": "6",
+      "accounts": [
+        {
+          "handle": "ChrisStigall",
+          "id": "22008787",
+          "profile": "https://x.com/ChrisStigall",
+          "display_name": "Chris Stigall",
+          "bio": "In Christ alone \nHarrumph! https://t.co/CIaU5TewGl | Podcast: https://t.co/bnCHLq42Lm",
+          "profile_links": [
+            "https://www.stigallforcongress.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q5108165"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "LarryOConnor",
+          "status": "excluded",
+          "reason": "Website or reference links to another account or institution."
+        }
+      ]
+    },
+    {
+      "id": "n120-mt-h-1-sam-forstag",
+      "name": "Sam Forstag",
+      "state": "MT",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "SamForstag",
+          "id": "941524530379423745",
+          "profile": "https://x.com/SamForstag",
+          "display_name": "Sam Forstag",
+          "bio": "Smokejumper. Union leader. \nCongressman-elect for western Montana.",
+          "profile_links": [
+            "http://samformontana.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q139374662",
+            "https://samformontana.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ne-h-2-denise-powell",
+      "name": "Denise Powell",
+      "state": "NE",
+      "chamber": "House",
+      "district": "2",
+      "accounts": [
+        {
+          "handle": "DeniseForNE",
+          "id": "1917760608717660161",
+          "profile": "https://x.com/DeniseForNE",
+          "display_name": "Denise Powell for Congress",
+          "bio": "Denise Powell is a mom, small business owner, public school champion and healthcare advocate who is running for Congress in Nebraska's 2nd District.",
+          "profile_links": [
+            "http://deniseforcongress.org"
+          ],
+          "sources": [
+            "https://deniseforcongress.org/"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-nv-h-2-teresa-benitez-thompson",
+      "name": "Teresa Benitez-Thompson",
+      "state": "NV",
+      "chamber": "House",
+      "district": "2",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-nh-h-1-stefany-shaheen",
+      "name": "Stefany Shaheen",
+      "state": "NH",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "Stefany4NH",
+          "id": "1927666031952093184",
+          "profile": "https://x.com/Stefany4NH",
+          "display_name": "Stefany Shaheen",
+          "bio": "Congresswoman-elect, NH-01. Health care advocate, entrepreneur, mother of four, and lifelong Granite Stater.",
+          "profile_links": [
+            "http://StefanyShaheen.com"
+          ],
+          "sources": [
+            "https://stefanyshaheen.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-nj-h-2-zack-mullock",
+      "name": "Zack Mullock",
+      "state": "NJ",
+      "chamber": "House",
+      "district": "2",
+      "accounts": [],
+      "excluded": [
+        {
+          "handle": "MullockForNJ",
+          "status": "unavailable",
+          "reason": "Could not find user with usernames: [MullockForNJ]."
+        }
+      ]
+    },
+    {
+      "id": "n120-nj-h-7-rebecca-bennett",
+      "name": "Rebecca Bennett",
+      "state": "NJ",
+      "chamber": "House",
+      "district": "7",
+      "accounts": [
+        {
+          "handle": "RebeccaForNJ07",
+          "id": "328064347",
+          "profile": "https://x.com/RebeccaForNJ07",
+          "display_name": "Rebecca Bennett",
+          "bio": "Former Navy helicopter & test pilot. Business leader. NJ-07 Congresswoman-elect.",
+          "profile_links": [
+            "https://rebeccabennettforcongress.com/"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q141373045",
+            "https://rebeccabennettforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-nj-h-12-adam-hamawy",
+      "name": "Adam Hamawy",
+      "state": "NJ",
+      "chamber": "House",
+      "district": "12",
+      "accounts": [
+        {
+          "handle": "HamawyForNJ",
+          "id": "1733904094870351872",
+          "profile": "https://x.com/HamawyForNJ",
+          "display_name": "Dr. Adam Hamawy",
+          "bio": "Surgeon, veteran, small business owner, father, and Congressman-elect for New Jersey’s 12th, fighting for a New Jersey where everyone can thrive. 🇺🇸",
+          "profile_links": [
+            "http://HamawyForNJ.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q138845735",
+            "https://hamawyfornj.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ny-h-7-claire-valdez",
+      "name": "Claire Valdez",
+      "state": "NY",
+      "chamber": "House",
+      "district": "7",
+      "accounts": [
+        {
+          "handle": "claireforny",
+          "id": "1692287796004761600",
+          "profile": "https://x.com/claireforny",
+          "display_name": "Claire Valdez",
+          "bio": "Congresswoman-elect for NY-7 (Western Queens, North Brooklyn). Union organizer and democratic socialist. Solidarity forever.",
+          "profile_links": [
+            "https://linktr.ee/claireforny"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q126911137",
+            "https://clairevaldezforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "claireforqueens",
+          "status": "unavailable",
+          "reason": "User has been suspended: [claireforqueens]."
+        }
+      ]
+    },
+    {
+      "id": "n120-ny-h-10-brad-lander",
+      "name": "Brad Lander",
+      "state": "NY",
+      "chamber": "House",
+      "district": "10",
+      "accounts": [
+        {
+          "handle": "bradlander",
+          "id": "19170880",
+          "profile": "https://x.com/bradlander",
+          "display_name": "Brad Lander",
+          "bio": "Congressmember-Elect for NY-10. Dad Lander. Love unions, justice, seltzer, and NYC. #FightDontFold",
+          "profile_links": [
+            "https://linktr.ee/bradlander"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q15109509",
+            "https://bradlanderforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ny-h-12-micah-lasher",
+      "name": "Micah Lasher",
+      "state": "NY",
+      "chamber": "House",
+      "district": "12",
+      "accounts": [
+        {
+          "handle": "MicahLasher",
+          "id": "587954258",
+          "profile": "https://x.com/MicahLasher",
+          "display_name": "Micah Lasher",
+          "bio": "Congressman-elect in NY-12. Assemblymember. Born and raised Upper West Sider. Ready for the fight. https://t.co/4z5FecvhZN",
+          "profile_links": [],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q127978568",
+            "https://micahlasher.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ny-h-13-darializa-avila-chevalier",
+      "name": "Darializa Avila Chevalier",
+      "state": "NY",
+      "chamber": "House",
+      "district": "13",
+      "accounts": [
+        {
+          "handle": "DarializaforNY",
+          "id": "1987890041583181825",
+          "profile": "https://x.com/DarializaforNY",
+          "display_name": "Darializa for Congress",
+          "bio": "Congresswoman-Elect for NY13 to secure housing for all, invest in our babies not bombs, & abolish ICE. https://t.co/HyTUbn6aPT",
+          "profile_links": [
+            "https://secure.actblue.com/donate/chevalier-soc"
+          ],
+          "sources": [
+            "https://www.darializaforcongress.com/"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ny-h-17-cait-conley",
+      "name": "Cait Conley",
+      "state": "NY",
+      "chamber": "House",
+      "district": "17",
+      "accounts": [
+        {
+          "handle": "CaitforNewYork",
+          "id": "1894536431529254912",
+          "profile": "https://x.com/CaitforNewYork",
+          "display_name": "Cait Conley",
+          "bio": "Combat veteran, West Point grad, public servant. Proud Hudson Valley native. Congresswoman-elect for NY-17. #LFG",
+          "profile_links": [
+            "http://www.caitconley.com"
+          ],
+          "sources": [
+            "https://caitconley.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-ny-h-21-anthony-constantino",
+      "name": "Anthony Constantino",
+      "state": "NY",
+      "chamber": "House",
+      "district": "21",
+      "accounts": [
+        {
+          "handle": "constantino",
+          "id": "1063501592",
+          "profile": "https://x.com/constantino",
+          "display_name": "Anthony Constantino",
+          "bio": "NY-21 Congressman-Elect",
+          "profile_links": [
+            "https://www.constantino.com/"
+          ],
+          "sources": [
+            "https://constantino.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-nc-h-3-raymond-smith-jr",
+      "name": "Raymond Smith Jr.",
+      "state": "NC",
+      "chamber": "House",
+      "district": "3",
+      "accounts": [
+        {
+          "handle": "RayESmithJr",
+          "id": "770081556908105728",
+          "profile": "https://x.com/RayESmithJr",
+          "display_name": "Dr. Raymond E. Smith Jr., Ed.D.",
+          "bio": "Congressman- elect for North Carolina's 3rd Congressional District, Decorated Combat Veteran, Educator (K-12 and Higher Ed), former School Board Vice Chairman.",
+          "profile_links": [
+            "https://raymondsmithfornc.com/"
+          ],
+          "sources": [
+            "https://raymondsmithfornc.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-nc-h-5-chuck-hubbard",
+      "name": "Chuck Hubbard",
+      "state": "NC",
+      "chamber": "House",
+      "district": "5",
+      "accounts": [
+        {
+          "handle": "ChuckHubbardNC",
+          "id": "1684027385211920384",
+          "profile": "https://x.com/ChuckHubbardNC",
+          "display_name": "Chuck Hubbard",
+          "bio": "Proud NC native | Former local journalist and publisher | Fierce advocate for the working class and small businesses | Representative-elect serving #NC05",
+          "profile_links": [
+            "https://hubbardforcongress.com/"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/w/index.php?oldid=1393632877",
+            "https://hubbardforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-nc-h-6-cyril-jefferson",
+      "name": "Cyril Jefferson",
+      "state": "NC",
+      "chamber": "House",
+      "district": "6",
+      "accounts": [],
+      "excluded": [
+        {
+          "handle": "CityofHighPoint",
+          "status": "excluded",
+          "reason": "Website or reference links to another account or institution."
+        }
+      ]
+    },
+    {
+      "id": "n120-nc-h-9-richard-ojeda",
+      "name": "Richard Ojeda",
+      "state": "NC",
+      "chamber": "House",
+      "district": "9",
+      "accounts": [
+        {
+          "handle": "ojedafornc",
+          "id": "1893092447367974912",
+          "profile": "https://x.com/ojedafornc",
+          "display_name": "Team Ojeda",
+          "bio": "🇺🇸 Ret. Army Major | Bronze Star x2\n🗳️ Running for Congress in NC-09\n💥 Fighting for vets, workers & the American Dream\n🔥 No BS. Just action.",
+          "profile_links": [
+            "http://ojedafornc.com"
+          ],
+          "sources": [
+            "https://ojedafornc.com/"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "voteojeda2020",
+          "status": "unavailable",
+          "reason": "User has been suspended: [voteojeda2020]."
+        }
+      ]
+    },
+    {
+      "id": "n120-nc-h-11-jamie-ager",
+      "name": "Jamie Ager",
+      "state": "NC",
+      "chamber": "House",
+      "district": "11",
+      "accounts": [
+        {
+          "handle": "JamieAgerNC",
+          "id": "1915004223579922432",
+          "profile": "https://x.com/JamieAgerNC",
+          "display_name": "Jamie Ager",
+          "bio": "Father of 3 | Husband to Amy | 4th Gen. Farmer and Owner of @HickoryNutGap | Representative-elect serving NC-11",
+          "profile_links": [
+            "https://AgerForCongress.com/"
+          ],
+          "sources": [
+            "https://agerforcongress.com/"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-nc-h-13-paul-barringer",
+      "name": "Paul Barringer",
+      "state": "NC",
+      "chamber": "House",
+      "district": "13",
+      "accounts": [
+        {
+          "handle": "PaulBarringerNC",
+          "id": "1925186970294104064",
+          "profile": "https://x.com/PaulBarringerNC",
+          "display_name": "Paul Barringer",
+          "bio": "Father, husband, Lee County native, trail hiker, fried chicken (and lentils) lover. Representative-elect serving #NC13",
+          "profile_links": [
+            "https://paulbarringer.com/"
+          ],
+          "sources": [
+            "https://paulbarringer.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-nc-h-14-lakesha-womack",
+      "name": "LaKesha Womack",
+      "state": "NC",
+      "chamber": "House",
+      "district": "14",
+      "accounts": [
+        {
+          "handle": "LaKeshaWomack",
+          "id": "26179487",
+          "profile": "https://x.com/LaKeshaWomack",
+          "display_name": "LaKesha Womack",
+          "bio": "I help professionals turn their visions into reality and coach executive teams to strategically achieve their organizational and personal goals.",
+          "profile_links": [
+            "http://BookLaKesha.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q142022893",
+            "https://www.womack4nc14.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-oh-h-7-brian-poindexter",
+      "name": "Brian Poindexter",
+      "state": "OH",
+      "chamber": "House",
+      "district": "7",
+      "accounts": [
+        {
+          "handle": "bpforcongress",
+          "id": "2004672112293019648",
+          "profile": "https://x.com/bpforcongress",
+          "display_name": "Brian Poindexter for Congress",
+          "bio": "When times get tough, working people need to stand up! Congressman-Elect in Ohio's 7th! Union ironworker & former labor organizer.",
+          "profile_links": [
+            "https://poindexterforcongress.com/"
+          ],
+          "sources": [
+            "https://poindexterforcongress.com/"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-oh-h-10-kristina-knickerbocker",
+      "name": "Kristina Knickerbocker",
+      "state": "OH",
+      "chamber": "House",
+      "district": "10",
+      "accounts": [
+        {
+          "handle": "KnickerbockerOH",
+          "id": "1947009576542384128",
+          "profile": "https://x.com/KnickerbockerOH",
+          "display_name": "Kristina Knickerbocker",
+          "bio": "Veteran, Nurse Practitioner, Mom.\nCandidate for Congress OH-10",
+          "profile_links": [
+            "https://linktr.ee/KristinaKnickerbocker"
+          ],
+          "sources": [
+            "https://kristinaknickerbocker.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-oh-h-15-don-leonard",
+      "name": "Don Leonard",
+      "state": "OH",
+      "chamber": "House",
+      "district": "15",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-pa-h-1-bob-harvie",
+      "name": "Bob Harvie",
+      "state": "PA",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "Bobharvie_PA01",
+          "id": "1907740076399812608",
+          "profile": "https://x.com/Bobharvie_PA01",
+          "display_name": "Bob Harvie for Congress",
+          "bio": "Running for Congress as a Democrat in PA-01. Father, teacher, lifelong Bucks resident, Democrat, Bucks County Commissioner.",
+          "profile_links": [
+            "http://www.bobharvieforcongress.com"
+          ],
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bob_Harvie",
+            "https://bobharvieforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-pa-h-3-chris-rabb",
+      "name": "Chris Rabb",
+      "state": "PA",
+      "chamber": "House",
+      "district": "3",
+      "accounts": [
+        {
+          "handle": "chrisrabb",
+          "id": "9543342",
+          "profile": "https://x.com/chrisrabb",
+          "display_name": "Congressman-Elect Chris Rabb | Rabb for Congress",
+          "bio": "Prospective member of Congress for Philly (PA-03)!",
+          "profile_links": [
+            "http://www.ChrisRabb.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q51754940",
+            "https://chrisrabb.com"
+          ],
+          "status": "verified"
+        },
+        {
+          "handle": "RepRabb",
+          "id": "799348782093701120",
+          "profile": "https://x.com/RepRabb",
+          "display_name": "Rep. Chris Rabb",
+          "bio": "Proud dad. Rabble-rouser. Public servant representing the people of NW Philly in PA's 200th legislative district & ALL Pennsylvanians! (He/him)",
+          "profile_links": [
+            "http://www.pahouse.com/rabb/contact"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q51754940"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-pa-h-7-bob-brooks",
+      "name": "Bob Brooks",
+      "state": "PA",
+      "chamber": "House",
+      "district": "7",
+      "accounts": [
+        {
+          "handle": "VoteBobBrooks",
+          "id": "1959274676468817921",
+          "profile": "https://x.com/VoteBobBrooks",
+          "display_name": "Bob Brooks",
+          "bio": "Firefighter. Union leader. Snowplow driver. Family man. \n\nCongressman-Elect for PA-07.",
+          "profile_links": [
+            "http://brooksforcongress.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q139676532",
+            "https://www.brooksforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-pa-h-8-paige-cognetti",
+      "name": "Paige Cognetti",
+      "state": "PA",
+      "chamber": "House",
+      "district": "8",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-pa-h-10-janelle-stelson",
+      "name": "Janelle Stelson",
+      "state": "PA",
+      "chamber": "House",
+      "district": "10",
+      "accounts": [
+        {
+          "handle": "JanelleStelson",
+          "id": "1708979827707981824",
+          "profile": "https://x.com/JanelleStelson",
+          "display_name": "Janelle Stelson",
+          "bio": "Emmy-winning news anchor. Putting the people of Central PA first - lower taxes for the middle class, affordable living and accountability in Washington.",
+          "profile_links": [
+            "http://janellestelson.com"
+          ],
+          "sources": [
+            "https://janellestelson.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-sc-h-1-nancy-lacore",
+      "name": "Nancy Lacore",
+      "state": "SC",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "nancylacore",
+          "id": "2013403394921123840",
+          "profile": "https://x.com/nancylacore",
+          "display_name": "Nancy Lacore",
+          "bio": "Mom of six, Navy vet, and retired Rear Admiral. Congresswoman-elect in #SC01",
+          "profile_links": [
+            "http://nancylacore.com"
+          ],
+          "sources": [
+            "https://nancylacore.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-sc-h-5-wes-climer",
+      "name": "Wes Climer",
+      "state": "SC",
+      "chamber": "House",
+      "district": "5",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-sd-h-at-large-marty-jackley",
+      "name": "Marty Jackley",
+      "state": "SD",
+      "chamber": "House",
+      "district": "at-large",
+      "accounts": [],
+      "excluded": [
+        {
+          "handle": "SDAttorneyGen",
+          "status": "excluded",
+          "reason": "Website or reference links to another account or institution."
+        }
+      ]
+    },
+    {
+      "id": "n120-tn-h-4-victoria-broderick",
+      "name": "Victoria Broderick",
+      "state": "TN",
+      "chamber": "House",
+      "district": "4",
+      "accounts": [
+        {
+          "handle": "Victoria4Tn",
+          "id": "1770435347626995712",
+          "profile": "https://x.com/Victoria4Tn",
+          "display_name": "Victoria Broderick",
+          "bio": "Candidate for Congress TN-4. Concerned Mom. fierce believer in democracy and rights!",
+          "profile_links": [
+            "https://linktr.ee/victoria4tennessee"
+          ],
+          "sources": [
+            "https://victoria4tennessee.org"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-tn-h-5-charlie-hatcher",
+      "name": "Charlie Hatcher",
+      "state": "TN",
+      "chamber": "House",
+      "district": "5",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-tn-h-6-johnny-garrett",
+      "name": "Johnny Garrett",
+      "state": "TN",
+      "chamber": "House",
+      "district": "6",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-tn-h-9-brent-taylor",
+      "name": "Brent Taylor",
+      "state": "TN",
+      "chamber": "House",
+      "district": "9",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-h-2-steve-toth",
+      "name": "Steve Toth",
+      "state": "TX",
+      "chamber": "House",
+      "district": "2",
+      "accounts": [
+        {
+          "handle": "SteveTothTX",
+          "id": "93902984",
+          "profile": "https://x.com/SteveTothTX",
+          "display_name": "Steve Toth",
+          "bio": "Husband, Dad, Grandpa, #ProLife #Christian #GOP #MAGA #Conservatarian #Candidate for Congressional District 2/TX State Rep/Twice Endorsed By Trump",
+          "profile_links": [
+            "http://www.SteveTothForCongress.com"
+          ],
+          "sources": [
+            "https://stevetothfortexas.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "Toth_4_Texas",
+          "status": "unavailable",
+          "reason": "Could not find user with usernames: [Toth_4_Texas]."
+        }
+      ]
+    },
+    {
+      "id": "n120-tx-h-8-jessica-hart-steinmann",
+      "name": "Jessica Hart Steinmann",
+      "state": "TX",
+      "chamber": "House",
+      "district": "8",
+      "accounts": [
+        {
+          "handle": "TeamSteinmann",
+          "id": "1966468396570066944",
+          "profile": "https://x.com/TeamSteinmann",
+          "display_name": "Team Steinmann",
+          "bio": "The official X account for the Steinmann campaign 🇺🇸 Proudly endorsed by President Trump, Senator Cruz, Lt. Gov. Patrick & Congressman Luttrell! #TX08",
+          "profile_links": [
+            "http://jessicasteinmann.com"
+          ],
+          "sources": [
+            "https://jessicasteinmann.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-h-9-leticia-gutierrez",
+      "name": "Leticia Gutierrez",
+      "state": "TX",
+      "chamber": "House",
+      "district": "9",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-h-10-chris-gober",
+      "name": "Chris Gober",
+      "state": "TX",
+      "chamber": "House",
+      "district": "10",
+      "accounts": [
+        {
+          "handle": "ChrisKGober",
+          "id": "1072803127",
+          "profile": "https://x.com/ChrisKGober",
+          "display_name": "Chris Gober",
+          "bio": "7th-generation Texan. Member-elect for U.S. Congress (TX-10). Fighting to preserve the freedom, frontiers, and boundless opportunity that built Texas.",
+          "profile_links": [
+            "https://chrisgober.com"
+          ],
+          "sources": [
+            "https://chrisgober.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-h-15-bobby-pulido",
+      "name": "Bobby Pulido",
+      "state": "TX",
+      "chamber": "House",
+      "district": "15",
+      "accounts": [
+        {
+          "handle": "bobbypulido425",
+          "id": "113812373",
+          "profile": "https://x.com/bobbypulido425",
+          "display_name": "Bobby Pulido",
+          "bio": "Siempre Desvelado. Rayado-Spurs...Texican. aveces canto. St Marys U. kappa sig. pocho sapiens. Congressman-elect Tx-15 no dm's. neg: infobobbypulido@yahoo.com",
+          "profile_links": [
+            "http://www.bobbypulido.com"
+          ],
+          "sources": [
+            "https://bobbypulido.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-h-19-tom-sell",
+      "name": "Tom Sell",
+      "state": "TX",
+      "chamber": "House",
+      "district": "19",
+      "accounts": [
+        {
+          "handle": "SellForTexas19",
+          "id": "1988768113312350208",
+          "profile": "https://x.com/SellForTexas19",
+          "display_name": "Tom Sell",
+          "bio": "Husband, Father, Business Owner, and Republican for Texas’ 19th Congressional District.",
+          "profile_links": [
+            "http://selltexastrue.com"
+          ],
+          "sources": [
+            "https://www.selltexastrue.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-h-21-mark-teixeira",
+      "name": "Mark Teixeira",
+      "state": "TX",
+      "chamber": "House",
+      "district": "21",
+      "accounts": [
+        {
+          "handle": "teixeiramark25",
+          "id": "273483641",
+          "profile": "https://x.com/teixeiramark25",
+          "display_name": "Mark Teixeira",
+          "bio": "Official X Account for Mark Teixeira. Congressman-Elect, TX-21. I love Jesus, my family, my country, and the great state of Texas.",
+          "profile_links": [
+            "http://texforcongress.com/"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q928196",
+            "https://teixeiraforcongress.com/"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-h-22-trever-nehls",
+      "name": "Trever Nehls",
+      "state": "TX",
+      "chamber": "House",
+      "district": "22",
+      "accounts": [
+        {
+          "handle": "TreverNehls",
+          "id": "64915810",
+          "profile": "https://x.com/TreverNehls",
+          "display_name": "Trever Nehls",
+          "bio": "Colonel (Ret.) Trever J. Nehls has dedicated his entire adult life to serving his country & community. He is running to represent TX-22 in Congress.",
+          "profile_links": [
+            "https://www.trevernehlsforcongress.com/"
+          ],
+          "sources": [
+            "https://trevernehlsforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-h-23-katy-padilla-stout",
+      "name": "Katy Padilla Stout",
+      "state": "TX",
+      "chamber": "House",
+      "district": "23",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-h-30-frederick-haynes-iii",
+      "name": "Frederick Haynes III",
+      "state": "TX",
+      "chamber": "House",
+      "district": "30",
+      "accounts": [
+        {
+          "handle": "fhunscripted",
+          "id": "52392235",
+          "profile": "https://x.com/fhunscripted",
+          "display_name": "Dr. Frederick D Haynes",
+          "bio": "Dr. Frederick D. Haynes, III is a follower and servant of Jesus, committed to prophetically making a difference.",
+          "profile_links": [
+            "http://www.fdhministries.org"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q138029769"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-h-32-jace-yarbrough",
+      "name": "Jace Yarbrough",
+      "state": "TX",
+      "chamber": "House",
+      "district": "32",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "A000376",
+      "name": "Colin Allred",
+      "state": "TX",
+      "chamber": "House",
+      "district": "33",
+      "accounts": [
+        {
+          "handle": "ColinAllredTX",
+          "id": "346964561",
+          "profile": "https://x.com/ColinAllredTX",
+          "display_name": "Colin Allred",
+          "bio": "Dad, 4th generation Texan, former NFL linebacker and civil rights lawyer, running to represent TX-33.",
+          "profile_links": [
+            "https://linktr.ee/colinallredtx"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q5144845",
+            "https://colinallred.com"
+          ],
+          "status": "verified"
+        },
+        {
+          "handle": "RepColinAllred",
+          "id": "1078355119920562176",
+          "profile": "https://x.com/RepColinAllred",
+          "display_name": "Rep. Colin Allred",
+          "bio": "Former U.S. Representative (TX-32). This account is now archived.",
+          "profile_links": [
+            "http://allred.house.gov"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q5144845"
+          ],
+          "status": "archived"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-h-35-johnny-garcia",
+      "name": "Johnny Garcia",
+      "state": "TX",
+      "chamber": "House",
+      "district": "35",
+      "accounts": [
+        {
+          "handle": "johnnygarciatx",
+          "id": "1990887812045176832",
+          "profile": "https://x.com/johnnygarciatx",
+          "display_name": "Johnny Garcia For Congress",
+          "bio": "Bexar County Sheriff's Deputy. I’m running to restore our Congress for working & middle-class families.",
+          "profile_links": [
+            "https://www.votejohnnygarcia.com/"
+          ],
+          "sources": [
+            "https://www.votejohnnygarcia.com/"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-tx-h-38-jon-bonck",
+      "name": "Jon Bonck",
+      "state": "TX",
+      "chamber": "House",
+      "district": "38",
+      "accounts": [],
+      "excluded": []
+    },
+    {
+      "id": "M001209",
+      "name": "Ben McAdams",
+      "state": "UT",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "BenMcAdams",
+          "id": "48255275",
+          "profile": "https://x.com/BenMcAdams",
+          "display_name": "Ben McAdams",
+          "bio": "Candidate for Utah’s 1st Congressional District, former Utah Congressman, Mayor of Salt Lake County, and Utah State Senator, father of four great kids",
+          "profile_links": [
+            "https://linktr.ee/benmcadams"
+          ],
+          "sources": [
+            "https://benmcadamsutah.com",
+            "http://benmcadams.com/"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "RepBenMcAdams",
+          "status": "unavailable",
+          "reason": "Could not find user with usernames: [RepBenMcAdams]."
+        },
+        {
+          "handle": "MayorBenMcAdams",
+          "status": "unavailable",
+          "reason": "Could not find user with usernames: [MayorBenMcAdams]."
+        }
+      ]
+    },
+    {
+      "id": "n120-va-h-1-shannon-taylor",
+      "name": "Shannon Taylor",
+      "state": "VA",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "ShannonTaylorVA",
+          "id": "3379608347",
+          "profile": "https://x.com/ShannonTaylorVA",
+          "display_name": "Shannon Taylor",
+          "bio": "Congresswoman-Elect in Virginia’s 1st District. Always fighting to keep families safe. Personal Account. @UVA & @URichmond alum.",
+          "profile_links": [
+            "https://shannontaylorva.com"
+          ],
+          "sources": [
+            "https://shannontaylorva.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "L000591",
+      "name": "Elaine Luria",
+      "state": "VA",
+      "chamber": "House",
+      "district": "2",
+      "accounts": [],
+      "excluded": [
+        {
+          "handle": "ElaineLuriaVA",
+          "status": "unavailable",
+          "reason": "User has been suspended: [ElaineLuriaVA]."
+        }
+      ]
+    },
+    {
+      "id": "n120-wa-h-4-amanda-mckinney",
+      "name": "Amanda McKinney",
+      "state": "WA",
+      "chamber": "House",
+      "district": "4",
+      "accounts": [
+        {
+          "handle": "_AmandaMcKinney",
+          "id": "1846441067455172611",
+          "profile": "https://x.com/_AmandaMcKinney",
+          "display_name": "Amanda McKinney for Washington",
+          "bio": "I’m Amanda McKinney and I am running for Congress as the only Trump Endorsed candidate in #WA04. Always Advocating for Washington State and Central Washington",
+          "profile_links": [
+            "https://www.mckinneyforwashington.com"
+          ],
+          "sources": [
+            "https://www.mckinneyforwashington.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-wi-h-1-mitchell-berman",
+      "name": "Mitchell Berman",
+      "state": "WI",
+      "chamber": "House",
+      "district": "1",
+      "accounts": [
+        {
+          "handle": "MBermanWI",
+          "id": "1960093585237241857",
+          "profile": "https://x.com/MBermanWI",
+          "display_name": "Mitchell Berman",
+          "bio": "ER Nurse. Father. Union member. Served veterans for 10 years at the VA. Running to serve Wisconsin's 1st Congressional District.",
+          "profile_links": [
+            "https://www.bermanforcongress.com/"
+          ],
+          "sources": [
+            "https://bermanforcongress.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-wi-h-3-rebecca-cooke",
+      "name": "Rebecca Cooke",
+      "state": "WI",
+      "chamber": "House",
+      "district": "3",
+      "accounts": [
+        {
+          "handle": "RebeccaforWI",
+          "id": "1445874755127726080",
+          "profile": "https://x.com/RebeccaforWI",
+          "display_name": "Rebecca Cooke",
+          "bio": "6th generation Wisconsinite. Small business owner. Farmer’s daughter. Waitress. Congresswoman-Elect #WI03",
+          "profile_links": [
+            "http://Cookeforwisconsin.com"
+          ],
+          "sources": [
+            "https://cookeforwisconsin.com"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "id": "n120-wi-h-7-michael-alfonso",
+      "name": "Michael Alfonso",
+      "state": "WI",
+      "chamber": "House",
+      "district": "7",
+      "accounts": [
+        {
+          "handle": "MikeAlfonsoWI",
+          "id": "1962259289088688130",
+          "profile": "https://x.com/MikeAlfonsoWI",
+          "display_name": "Michael Alfonso",
+          "bio": "Proud Wisconsinite 🧀 | UW–Madison grad | Congressman-elect for Wisconsin’s 7th District | America First 🇺🇸",
+          "profile_links": [
+            "http://www.alfonsoforwisconsin.com"
+          ],
+          "sources": [
+            "https://www.wikidata.org/wiki/Q138798000",
+            "https://www.alfonsoforwisconsin.com/"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "RepTiffany",
+          "status": "excluded",
+          "reason": "Website or reference links to another account or institution."
+        }
+      ]
+    },
+    {
+      "id": "n120-wy-h-at-large-chuck-gray",
+      "name": "Chuck Gray",
+      "state": "WY",
+      "chamber": "House",
+      "district": "at-large",
+      "accounts": [
+        {
+          "handle": "ChuckForWyoming",
+          "id": "725350007537324032",
+          "profile": "https://x.com/ChuckForWyoming",
+          "display_name": "Secretary Chuck Gray",
+          "bio": "Wyoming's Congressman-Elect | Secretary of State | MAGA Conservative",
+          "profile_links": [
+            "http://chuckforwyoming.com"
+          ],
+          "sources": [
+            "https://chuckforwyoming.com/"
+          ],
+          "status": "verified"
+        }
+      ],
+      "excluded": [
+        {
+          "handle": "ChuckGrayWY",
+          "status": "unavailable",
+          "reason": "Could not find user with usernames: [ChuckGrayWY]."
+        }
+      ]
+    }
+  ]
+}
