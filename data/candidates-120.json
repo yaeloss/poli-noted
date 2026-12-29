@@ -1,0 +1,601 @@
+{
+  "source": "Wikidata",
+  "verified": false,
+  "note": "Candidate X handles from Wikidata for incoming members. These are unverified and are not Poli Noted account mappings. Do not copy them into member ac lists or scripts/accounts.json until each handle is verified.",
+  "members": [
+    {
+      "id": "P000619",
+      "name": "Mary Peltola",
+      "st": "AK",
+      "c": "S",
+      "di": null,
+      "handles": [
+        "MaryPeltola"
+      ],
+      "wikidata": "Q13562231",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-il-s-s-juliana-stratton",
+      "name": "Juliana Stratton",
+      "st": "IL",
+      "c": "S",
+      "di": null,
+      "handles": [
+        "LtGovStratton",
+        "JulianaStratton"
+      ],
+      "wikidata": "Q27787878",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ia-s-s-josh-turek",
+      "name": "Josh Turek",
+      "st": "IA",
+      "c": "S",
+      "di": null,
+      "handles": [
+        "Turek4Iowa"
+      ],
+      "wikidata": "Q108470940",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ks-s-s-adam-hamilton",
+      "name": "Adam Hamilton",
+      "st": "KS",
+      "c": "S",
+      "di": null,
+      "handles": [
+        "Hamilton4Kansas"
+      ],
+      "wikidata": "Q4679181",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-me-s-s-troy-jackson",
+      "name": "Troy Jackson",
+      "st": "ME",
+      "c": "S",
+      "di": null,
+      "handles": [
+        "TroyJackson207"
+      ],
+      "wikidata": "Q7846807",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-mi-s-s-abdul-el-sayed",
+      "name": "Abdul El-Sayed",
+      "st": "MI",
+      "c": "S",
+      "di": null,
+      "handles": [
+        "AbdulElSayed"
+      ],
+      "wikidata": "Q25752879",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-mn-s-s-peggy-flanagan",
+      "name": "Peggy Flanagan",
+      "st": "MN",
+      "c": "S",
+      "di": null,
+      "handles": [
+        "peggyflanagan",
+        "LtGovFlanagan"
+      ],
+      "wikidata": "Q21662866",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ms-s-s-scott-colom",
+      "name": "Scott Colom",
+      "st": "MS",
+      "c": "S",
+      "di": null,
+      "handles": [
+        "scott_colom"
+      ],
+      "wikidata": "Q115492489",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-mt-s-s-kurt-alme",
+      "name": "Kurt Alme",
+      "st": "MT",
+      "c": "S",
+      "di": null,
+      "handles": [
+        "KurtAlme"
+      ],
+      "wikidata": "Q40342099",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-nc-s-s-roy-cooper",
+      "name": "Roy Cooper",
+      "st": "NC",
+      "c": "S",
+      "di": null,
+      "handles": [
+        "RoyCooperNC"
+      ],
+      "wikidata": "Q7372694",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-sc-s-s-annie-andrews",
+      "name": "Annie Andrews",
+      "st": "SC",
+      "c": "S",
+      "di": null,
+      "handles": [
+        "AnnieAndrewsMD"
+      ],
+      "wikidata": "Q90094834",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-tx-s-s-james-talarico",
+      "name": "James Talarico",
+      "st": "TX",
+      "c": "S",
+      "di": null,
+      "handles": [
+        "jamestalarico"
+      ],
+      "wikidata": "Q100742942",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-az-h-1-amish-shah",
+      "name": "Amish Shah",
+      "st": "AZ",
+      "c": "H",
+      "di": 1,
+      "handles": [
+        "DrAmishShah"
+      ],
+      "wikidata": "Q60736979",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ca-h-11-scott-wiener",
+      "name": "Scott Wiener",
+      "st": "CA",
+      "c": "H",
+      "di": 11,
+      "handles": [
+        "Scott_Wiener"
+      ],
+      "wikidata": "Q7437504",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ca-h-26-jacqui-irwin",
+      "name": "Jacqui Irwin",
+      "st": "CA",
+      "c": "H",
+      "di": 26,
+      "handles": [
+        "jacquiirwin"
+      ],
+      "wikidata": "Q18687938",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ca-h-34-angela-gonzales-torres",
+      "name": "Angela Gonzales-Torres",
+      "st": "CA",
+      "c": "H",
+      "di": 34,
+      "handles": [
+        "Angela4CA"
+      ],
+      "wikidata": "Q141322192",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "S001153",
+      "name": "Hilda Solis",
+      "st": "CA",
+      "c": "H",
+      "di": 38,
+      "handles": [
+        "hildasolis",
+        "HildaSolis"
+      ],
+      "wikidata": "Q50610",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-co-h-4-eileen-laubacher",
+      "name": "Eileen Laubacher",
+      "st": "CO",
+      "c": "H",
+      "di": 4,
+      "handles": [
+        "EileenforCO"
+      ],
+      "wikidata": "Q58822141",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ga-h-13-jasmine-clark",
+      "name": "Jasmine Clark",
+      "st": "GA",
+      "c": "H",
+      "di": 13,
+      "handles": [
+        "jasmineforga"
+      ],
+      "wikidata": "Q59209397",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-il-h-9-daniel-biss",
+      "name": "Daniel Biss",
+      "st": "IL",
+      "c": "H",
+      "di": 9,
+      "handles": [
+        "danielbiss",
+        "DanielBiss"
+      ],
+      "wikidata": "Q3013758",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-in-h-5-j-d-ford",
+      "name": "J. D. Ford",
+      "st": "IN",
+      "c": "H",
+      "di": 5,
+      "handles": [
+        "SenatorJDFord"
+      ],
+      "wikidata": "Q58755278",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ia-h-1-christina-bohannan",
+      "name": "Christina Bohannan",
+      "st": "IA",
+      "c": "H",
+      "di": 1,
+      "handles": [
+        "bohannanfor85"
+      ],
+      "wikidata": "Q106588848",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ia-h-2-lindsay-james",
+      "name": "Lindsay James",
+      "st": "IA",
+      "c": "H",
+      "di": 2,
+      "handles": [
+        "Lindsay4Iowa"
+      ],
+      "wikidata": "Q85776738",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ky-h-6-zach-dembo",
+      "name": "Zach Dembo",
+      "st": "KY",
+      "c": "H",
+      "di": 6,
+      "handles": [
+        "ZachDemboKY"
+      ],
+      "wikidata": "Q141808919",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-me-h-2-paul-lepage",
+      "name": "Paul LePage",
+      "st": "ME",
+      "c": "H",
+      "di": 2,
+      "handles": [
+        "Governor_LePage"
+      ],
+      "wikidata": "Q881196",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-mi-h-4-sean-mccann",
+      "name": "Sean McCann",
+      "st": "MI",
+      "c": "H",
+      "di": 4,
+      "handles": [
+        "SeanAMcCann"
+      ],
+      "wikidata": "Q16213620",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-mo-h-2-fred-wellman",
+      "name": "Fred Wellman",
+      "st": "MO",
+      "c": "H",
+      "di": 2,
+      "handles": [
+        "FPWellman",
+        "WellmanForMO"
+      ],
+      "wikidata": "Q131344046",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-mo-h-6-chris-stigall",
+      "name": "Chris Stigall",
+      "st": "MO",
+      "c": "H",
+      "di": 6,
+      "handles": [
+        "ChrisStigall"
+      ],
+      "wikidata": "Q5108165",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-mt-h-1-sam-forstag",
+      "name": "Sam Forstag",
+      "st": "MT",
+      "c": "H",
+      "di": 1,
+      "handles": [
+        "SamForstag"
+      ],
+      "wikidata": "Q139374662",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-nj-h-7-rebecca-bennett",
+      "name": "Rebecca Bennett",
+      "st": "NJ",
+      "c": "H",
+      "di": 7,
+      "handles": [
+        "RebeccaForNJ07"
+      ],
+      "wikidata": "Q141373045",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-nj-h-12-adam-hamawy",
+      "name": "Adam Hamawy",
+      "st": "NJ",
+      "c": "H",
+      "di": 12,
+      "handles": [
+        "HamawyForNJ"
+      ],
+      "wikidata": "Q138845735",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ny-h-7-claire-valdez",
+      "name": "Claire Valdez",
+      "st": "NY",
+      "c": "H",
+      "di": 7,
+      "handles": [
+        "claireforny",
+        "claireforqueens"
+      ],
+      "wikidata": "Q126911137",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ny-h-10-brad-lander",
+      "name": "Brad Lander",
+      "st": "NY",
+      "c": "H",
+      "di": 10,
+      "handles": [
+        "bradlander"
+      ],
+      "wikidata": "Q15109509",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-ny-h-12-micah-lasher",
+      "name": "Micah Lasher",
+      "st": "NY",
+      "c": "H",
+      "di": 12,
+      "handles": [
+        "MicahLasher"
+      ],
+      "wikidata": "Q127978568",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-nc-h-9-richard-ojeda",
+      "name": "Richard Ojeda",
+      "st": "NC",
+      "c": "H",
+      "di": 9,
+      "handles": [
+        "voteojeda2020"
+      ],
+      "wikidata": "Q30121703",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-nc-h-14-lakesha-womack",
+      "name": "LaKesha Womack",
+      "st": "NC",
+      "c": "H",
+      "di": 14,
+      "handles": [
+        "LaKeshaWomack"
+      ],
+      "wikidata": "Q142022893",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-pa-h-3-chris-rabb",
+      "name": "Chris Rabb",
+      "st": "PA",
+      "c": "H",
+      "di": 3,
+      "handles": [
+        "chrisrabb",
+        "RepRabb"
+      ],
+      "wikidata": "Q51754940",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-pa-h-7-bob-brooks",
+      "name": "Bob Brooks",
+      "st": "PA",
+      "c": "H",
+      "di": 7,
+      "handles": [
+        "VoteBobBrooks"
+      ],
+      "wikidata": "Q139676532",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-tx-h-2-steve-toth",
+      "name": "Steve Toth",
+      "st": "TX",
+      "c": "H",
+      "di": 2,
+      "handles": [
+        "Toth_4_Texas"
+      ],
+      "wikidata": "Q16193904",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-tx-h-21-mark-teixeira",
+      "name": "Mark Teixeira",
+      "st": "TX",
+      "c": "H",
+      "di": 21,
+      "handles": [
+        "teixeiramark25"
+      ],
+      "wikidata": "Q928196",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-tx-h-30-frederick-haynes-iii",
+      "name": "Frederick Haynes III",
+      "st": "TX",
+      "c": "H",
+      "di": 30,
+      "handles": [
+        "fhunscripted"
+      ],
+      "wikidata": "Q138029769",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "A000376",
+      "name": "Colin Allred",
+      "st": "TX",
+      "c": "H",
+      "di": 33,
+      "handles": [
+        "ColinAllredTX",
+        "RepColinAllred"
+      ],
+      "wikidata": "Q5144845",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "M001209",
+      "name": "Ben McAdams",
+      "st": "UT",
+      "c": "H",
+      "di": 1,
+      "handles": [
+        "MayorBenMcAdams",
+        "RepBenMcAdams"
+      ],
+      "wikidata": "Q4886138",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "L000591",
+      "name": "Elaine Luria",
+      "st": "VA",
+      "c": "H",
+      "di": 2,
+      "handles": [
+        "ElaineLuriaVA"
+      ],
+      "wikidata": "Q58323073",
+      "source": "Wikidata",
+      "verified": false
+    },
+    {
+      "id": "n120-wi-h-7-michael-alfonso",
+      "name": "Michael Alfonso",
+      "st": "WI",
+      "c": "H",
+      "di": 7,
+      "handles": [
+        "MikeAlfonsoWI"
+      ],
+      "wikidata": "Q138798000",
+      "source": "Wikidata",
+      "verified": false
+    }
+  ]
+}

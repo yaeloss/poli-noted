@@ -4,6 +4,9 @@ import json, os, re, subprocess, urllib.parse, urllib.request, urllib.error
 from pathlib import Path
 from refresh import LATEST, STATE, seed, load, assemble, DAILY_POST_LOOKUPS
 from names import apply_display_names
+from congress import (
+    LATEST_120, START_120, apply_pending_changes, assemble_congress, drop_departed_posts,
+)
 
 ACCOUNTS=Path('scripts/accounts.json')
 BUDGET=Path('scripts/budget.json')
@@ -11,7 +14,7 @@ POST_LOOKUP_BATCH=100
 
 def save(path,obj):
     path.parent.mkdir(exist_ok=True)
-    options={'separators':(',',':')} if path==LATEST else {'sort_keys':True,'indent':2}
+    options={'separators':(',',':')} if path in (LATEST, LATEST_120) else {'sort_keys':True,'indent':2}
     path.write_text(json.dumps(obj,ensure_ascii=False,**options)+'\n')
 
 def push(message,*paths):
@@ -129,12 +132,24 @@ def publish(work,accounts,budget):
                         state['matched'][p['id']]=users[p['author_id']]
                 checked.update(batch)
             state['checked']=sorted(checked)
-    assemble(data,work['notes'],state['matched'])
+    assemble(data,work['notes'],state['matched'],post_cutoff=START_120)
     apply_display_names(data)
     data['meta']['mappedAccounts']=len(accounts)
     save(STATE,state)
     save(LATEST,data)
-    push('Refresh Community Notes for '+data['meta']['dataDate'],STATE,LATEST)
+    published=[STATE,LATEST]
+    current=load(LATEST_120,None)
+    if current and len(data.get('members') or [])==533:
+        apply_pending_changes(current,today)
+        assemble_congress(current,work['notes'],state['matched'],archive=data,congress=120)
+        apply_display_names(current)
+        current['meta']['dataDate']=data['meta']['dataDate']
+        current['meta']['xTotalNotes']=data['meta'].get('xTotalNotes')
+        current['meta']['xTotalCrhNotes']=data['meta'].get('xTotalCrhNotes')
+        current['meta']['mappedAccounts']=len(accounts)
+        save(LATEST_120,current)
+        published.append(LATEST_120)
+    push('Refresh Community Notes for '+data['meta']['dataDate'],*published)
 
 if __name__=='__main__':
     accounts=load(ACCOUNTS,{})
@@ -151,5 +166,16 @@ if __name__=='__main__':
     batch=Path(os.environ['RUNNER_TEMP'])/'batch.json'
     if batch.exists():
         publish(load(batch,{}),accounts,budget)
+    else:
+        current=load(LATEST_120,None)
+        if current:
+            today=dt.datetime.now(dt.timezone.utc).date().isoformat()
+            pending_before=list(current.get('pendingChanges') or [])
+            apply_pending_changes(current,today)
+            if current.get('pendingChanges')!=pending_before:
+                drop_departed_posts(current)
+                apply_display_names(current)
+                save(LATEST_120,current)
+                push('Apply dated 120th Congress roster change',LATEST_120)
     if budget.get('paused') and os.environ.get('GITHUB_EVENT_NAME')=='workflow_dispatch':
         raise SystemExit('X authorization or lookup failed. Check the bearer token and credits.')
