@@ -1,11 +1,12 @@
 """Older helpful notes backfilled for new 120th Congress members."""
+import datetime as dt
 import json
 import unittest
 from copy import deepcopy
 from pathlib import Path
 
 import refresh
-from congress import assemble_congress, notes_from_posts
+from congress import CURRENT, assemble_congress, notes_from_posts
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -62,32 +63,45 @@ class BackfillChecks(unittest.TestCase):
         posts = {p['tid']: p for p in self.current['posts']}
         members = {m['b']: m for m in self.current['members']}
         self.assertEqual(len(BACKFILL), 36)
-        notes = 0
+        self.assertEqual(len({member_id for member_id, _ in BACKFILL.values()}), 9)
         for tid, (member_id, handle) in BACKFILL.items():
-            self.assertIn(tid, posts)
+            self.assertIn(member_id, members)
+            self.assertIn(handle, members[member_id]['ac'])
+            # Later refreshes drop a backfilled post if its notes stop being helpful.
+            if tid not in posts:
+                continue
             post = posts[tid]
             self.assertEqual(post['h'], handle)
-            if member_id:
-                self.assertEqual(post['b'], member_id)
-            member = members[post['b']]
-            self.assertIn(handle, member['ac'])
-            self.assertTrue(member.get('tracked'))
+            self.assertEqual(post['b'], member_id)
+            self.assertTrue(members[member_id].get('tracked'))
             self.assertEqual(post['n'], len(post.get('allNotes') or [1]))
-            notes += post['n']
-        self.assertEqual(notes, 48)
-        self.assertEqual(len({posts[t]['b'] for t in BACKFILL}), 9)
         self.assertEqual(len(posts), len(self.current['posts']))
 
+    def test_bundled_120th_fallback_is_a_valid_independent_snapshot(self):
+        from test_congress import check_snapshot, embedded
+        fallback = embedded('congress-120-data')
+        # Refresh updates data files only. The bundled fallback may therefore
+        # be older than the live data.
+        self.assertEqual(fallback['meta']['congress'], 120)
+        self.assertEqual(fallback['meta']['starts'], '2027-01-03')
+        self.assertEqual(fallback['meta'].get('archiveCongress'), 119)
+        bundled_date = fallback['meta']['dataDate']
+        current_date = self.current['meta']['dataDate']
+        dt.date.fromisoformat(bundled_date)
+        self.assertLessEqual(bundled_date, current_date)
+        check_snapshot(self, fallback, CURRENT)
+        fallback_members = {m['b']: m for m in fallback['members']}
+        for tid, (member_id, handle) in BACKFILL.items():
+            self.assertIn(handle, fallback_members[member_id]['ac'])
+
     def test_member_counts_match_their_posts(self):
+        member_ids = {member_id for member_id, _ in BACKFILL.values()}
         for member in self.current['members']:
-            group = [p for p in self.current['posts'] if p['b'] == member['b']]
-            if member['b'] in {self.current_post_member(t) for t in BACKFILL}:
+            if member['b'] in member_ids:
+                group = [p for p in self.current['posts'] if p['b'] == member['b']]
                 self.assertEqual(member['np'], len(group))
                 self.assertEqual(member['cn'], sum(p['n'] for p in group))
-                self.assertEqual(member['ld'], max(p['d'] for p in group))
-
-    def current_post_member(self, tid):
-        return next(p['b'] for p in self.current['posts'] if p['tid'] == tid)
+                self.assertEqual(member['ld'], max((p['d'] for p in group), default=''))
 
     def test_state_keeps_the_mappings_for_later_refreshes(self):
         for tid, (_, handle) in BACKFILL.items():
@@ -111,10 +125,26 @@ class BackfillChecks(unittest.TestCase):
         return by_post
 
     def test_refresh_keeps_backfilled_posts_in_the_120th_view(self):
+        notes = self.snapshot_notes()
+        # Supply helpful notes for every backfilled post so this check does not
+        # depend on which notes are still helpful in the latest snapshot.
+        for tid in BACKFILL:
+            if tid not in notes:
+                notes[tid] = [(1, str(int(tid) + 1), '2026-01-01', 'helpful note')]
         data = deepcopy(self.current)
-        assemble_congress(data, self.snapshot_notes(), dict(self.state['matched']), archive=self.archive, congress=120)
-        kept = {p['tid'] for p in data['posts']}
-        self.assertTrue(set(BACKFILL) <= kept)
+        data['posts'] = []
+        assemble_congress(data, notes, dict(self.state['matched']), archive=self.archive, congress=120)
+        kept = {p['tid']: p for p in data['posts']}
+        self.assertTrue(set(BACKFILL) <= set(kept))
+        for tid, (member_id, handle) in BACKFILL.items():
+            self.assertEqual((kept[tid]['b'], kept[tid]['h']), (member_id, handle))
+
+        removed = next(iter(BACKFILL))
+        del notes[removed]
+        assemble_congress(data, notes, dict(self.state['matched']), archive=self.archive, congress=120)
+        remaining = {p['tid'] for p in data['posts']}
+        self.assertNotIn(removed, remaining)
+        self.assertTrue(set(BACKFILL) - {removed} <= remaining)
 
     def test_refresh_does_not_leak_backfilled_posts_into_the_119th_archive(self):
         known = dict(self.state['matched'])
@@ -124,10 +154,6 @@ class BackfillChecks(unittest.TestCase):
         self.assertTrue({p['tid'] for p in data['posts']}.isdisjoint(BACKFILL))
         self.assertEqual(len(data['posts']), len(self.archive['posts']))
 
-    def test_bundled_120th_fallback_matches_the_data_file(self):
-        html = (ROOT / 'index.html').read_text()
-        embedded = json.loads(html.split('id="congress-120-data" type="application/json">')[1].split('</script>')[0])
-        self.assertEqual(embedded, self.current)
 
 
 if __name__ == '__main__':
