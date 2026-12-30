@@ -101,7 +101,7 @@ def free_authors(root,targets,users):
                     matches[tid]=users.get(uid)
     return matches
 
-def assemble(data,by_post,known):
+def assemble(data,by_post,known,post_cutoff=None):
     roster={h:m for m in data['members'] for h in m['ac']}
     posts=[]
     for tid,h in known.items():
@@ -110,8 +110,11 @@ def assemble(data,by_post,known):
         m=roster[h]
         notes=[dict(id=nid,d=d,s=text) for _,nid,d,text in sorted(by_post[tid],key=lambda x:x[1])]
         first=notes[0]
+        post_date=day((int(tid)>>22)+1288834974657)
+        if post_cutoff and post_date>=post_cutoff:
+            continue
         post={k:m[k] for k in ('b','p','st','c')}
-        post.update(tid=tid,h=h,d=day((int(tid)>>22)+1288834974657),nd=first['d'],
+        post.update(tid=tid,h=h,d=post_date,nd=first['d'],
                     nid=first['id'],s=first['s'],n=len(notes))
         if len(notes)>1:
             post['allNotes']=notes
