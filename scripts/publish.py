@@ -4,6 +4,7 @@ import json, os, re, subprocess, urllib.parse, urllib.request, urllib.error
 from pathlib import Path
 from refresh import LATEST, STATE, seed, load, assemble, DAILY_POST_LOOKUPS
 from names import apply_display_names
+from sync_fallback import sync_fallback
 from congress import (
     LATEST_120, START_120, apply_pending_changes, assemble_congress, drop_departed_posts,
 )
@@ -148,7 +149,7 @@ def publish(work,accounts,budget):
         current['meta']['xTotalCrhNotes']=data['meta'].get('xTotalCrhNotes')
         current['meta']['mappedAccounts']=len(accounts)
         save(LATEST_120,current)
-        published.append(LATEST_120)
+        published.extend([LATEST_120,sync_fallback(current)])
     push('Refresh Community Notes for '+data['meta']['dataDate'],*published)
 
 if __name__=='__main__':
@@ -176,6 +177,6 @@ if __name__=='__main__':
                 drop_departed_posts(current)
                 apply_display_names(current)
                 save(LATEST_120,current)
-                push('Apply dated 120th Congress roster change',LATEST_120)
+                push('Apply dated 120th Congress roster change',LATEST_120,sync_fallback(current))
     if budget.get('paused') and os.environ.get('GITHUB_EVENT_NAME')=='workflow_dispatch':
         raise SystemExit('X authorization or lookup failed. Check the bearer token and credits.')

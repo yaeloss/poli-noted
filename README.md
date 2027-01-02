@@ -12,6 +12,8 @@ The page has a Congress menu. Until January 3, 2027, the 119th Congress archive 
 
 [Refresh Poli Noted](https://github.com/yaeloss/poli-noted/actions/workflows/refresh.yml) checks for new X archives twice daily at 08:37 and 16:37 UTC. The live page reads `data/latest.json` (119th Congress archive) and `data/congress-120.json` (120th Congress view) from the public main branch, caches successful 119th updates and falls back to the embedded December 22, 2026 edition. Opening the HTML directly offline uses the bundled editions. Data updates need no Cloudflare credentials or redeployment.
 
+Refresh updates the embedded 120th Congress fallback to match data/congress-120.json. For a manual data correction, run python3 scripts/sync_fallback.py and commit index.html with the data.
+
 The 119th Congress roster, counts, CSV exports and the embedded December 22, 2026 edition stay intact as an archive. Refresh continues to update that archive for posts dated before January 3, 2027. The same refresh also updates the 120th view for members with verified X accounts.
 
 Featured noted posts live in `data/highlights.json`, are fetched independently of the archive date, and render in a dedicated "Featured noted posts" section above "Latest noted posts". Use `{"highlights":[{"tid":"POST_ID"}]}` to feature a post already in `data/latest.json`. For a post that is not in the official archive yet, include `tid`, `b` or `h`, `d`, and the verified note text `s` (plus optional `nid`, `nd`, and `n`). When the official `latest.json` entry appears, that record replaces the inline fields. An empty list hides the featured section and leaves the newest three noted posts unchanged. Highlight edits need no Cloudflare redeployment.
